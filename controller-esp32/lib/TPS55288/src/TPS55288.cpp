@@ -6,7 +6,7 @@ TPS55288::TPS55288() : m_wire(nullptr), m_i2c_address(TPS55288_I2C_ADDR_DEFAULT)
     memset(&registers, 0, sizeof(registers));
 }
 
-bool TPS55288::begin(uint8_t addr, TwoWire *wire)
+bool TPS55288::begin(uint8_t addr, TwoWire *wire, float target_vout)
 {
     m_i2c_address = addr;
     m_wire = wire;
@@ -27,10 +27,10 @@ bool TPS55288::begin(uint8_t addr, TwoWire *wire)
     writeRegister(REG_VOUT_FS, TPS_FBR_2);
     writeRegister(REG_VOUT_SR, 3);
 
-    // Configure feedback resistors for 5V output by default
+    // Configure feedback resistors for target output voltage
     // VREF = (VOUT - 0.6V) / 0.015
-    // For 5V: VREF = (5.0 - 0.6) / 0.015 = 293.33 ≈ 293 = 0x125
-    writeVref(293);
+    uint16_t target_vref = (uint16_t)((target_vout - 0.6) / 0.015);
+    writeVref(target_vref);
 
     delay(10); // Allow time for initialization
 
@@ -63,8 +63,13 @@ void TPS55288::writeVref(uint16_t vref)
     uint8_t vref_l = vref & 0xFF;
     uint8_t vref_h = (vref >> 8) & 0x03;
 
+    // Write LSB directly
     writeRegister(REG_REF_LSB, vref_l);
-    writeRegister(REG_REF_MSB, vref_h);
+
+    // Read-modify-write MSB to preserve unrelated bits in this register
+    uint8_t msb_old = readRegister(REG_REF_MSB);
+    uint8_t msb_new = (uint8_t)((msb_old & 0xFC) | vref_h); // keep upper 6 bits, set [1:0]
+    writeRegister(REG_REF_MSB, msb_new);
 
     registers.VREF = vref;
 }
@@ -109,6 +114,18 @@ void TPS55288::setOutputEnable(bool enable)
     }
 
     writeRegister(REG_MODE, mode);
+    delay(10); // Wait for device to process
+
+    // Verify write was successful by reading back
+    uint8_t mode_readback = readRegister(REG_MODE);
+    uint8_t oe_bit = (mode_readback >> 7) & 0x01;
+
+    if (enable && oe_bit == 0)
+    {
+        Serial.printf("[TPS55288@0x%02X] ⚠️  WARNING: OE enable write may have failed! Readback MODE=0x%02X (OE bit=%u)\n",
+                      m_i2c_address, mode_readback, oe_bit);
+    }
+
     registers.OE = enable ? 1 : 0;
 }
 
@@ -117,7 +134,16 @@ void TPS55288::writeRegister(uint8_t regAddr, uint8_t regVal)
     m_wire->beginTransmission(m_i2c_address);
     m_wire->write(regAddr);
     m_wire->write(regVal);
-    m_wire->endTransmission();
+    uint8_t error = m_wire->endTransmission();
+
+    // Diagnostic: Log write errors
+    if (error != 0)
+    {
+        Serial.printf("[TPS55288@0x%02X] Write error: addr=0x%02X val=0x%02X error=%d\n",
+                      m_i2c_address, regAddr, regVal, error);
+    }
+
+    delayMicroseconds(100); // Add delay after writes for device to process
 }
 
 uint8_t TPS55288::readRegister(uint8_t regAddr)
@@ -136,4 +162,32 @@ uint8_t TPS55288::readRegister(uint8_t regAddr)
     }
 
     return 0;
+}
+
+void TPS55288::setFeedbackProfile(uint8_t vout_fs_value)
+{
+    writeRegister(REG_VOUT_FS, vout_fs_value);
+    registers.VOUT_FS = vout_fs_value;
+}
+
+void TPS55288::setCurrentLimit(uint8_t limit_reg)
+{
+    // Ensure enable bit is set while keeping only low 7 bits for limit value
+    writeRegister(REG_IOUT_LIMIT, (uint8_t)((limit_reg & 0x7F) | TPS_IOUT_LIMIT_ENABLE));
+    registers.I_OUT_LIMIT = (uint8_t)((limit_reg & 0x7F) | TPS_IOUT_LIMIT_ENABLE);
+}
+
+void TPS55288::clearFaults()
+{
+    // OCP/SCP faults are latched states that clear by cycling OE off/on
+    // Disable output
+    setOutputEnable(false);
+    delay(50); // Wait for output to fully discharge
+
+    // Re-enable output to clear fault latches
+    setOutputEnable(true);
+    delay(10); // Allow output to stabilize
+
+    // Read status to verify faults are cleared
+    readAllRegisters();
 }

@@ -48,9 +48,10 @@ public:
      * @brief Initialize the TPS55288 with specific I2C parameters
      * @param addr I2C slave address (its address is 74h or 75h depending on the MODE pin resistor value)
      * @param wire Pointer to TwoWire interface (default: &Wire)
+     * @param target_vout Target output voltage in volts (default: 5.0V, used to compute VREF)
      * @return true if initialization successful
      */
-    bool begin(uint8_t addr = TPS55288_I2C_ADDR_DEFAULT, TwoWire *wire = &Wire);
+    bool begin(uint8_t addr = TPS55288_I2C_ADDR_DEFAULT, TwoWire *wire = &Wire, float target_vout = 5.0f);
 
     /**
      * @brief Set output voltage
@@ -79,6 +80,25 @@ public:
      * @param enable true to enable, false to disable
      */
     void setOutputEnable(bool enable);
+
+    /**
+     * @brief Set feedback profile bits (VOUT_FS)
+     * Note: Boards without external feedback should use the proper internal profile per datasheet.
+     * Common options: 0x00 or 0x02 for FBR variants.
+     */
+    void setFeedbackProfile(uint8_t vout_fs_value);
+
+    /**
+     * @brief Set output current limit register (enables limit bit automatically)
+     * @param limit_reg One of TPS_IOUT_LIMIT_* values (low 7 bits used)
+     */
+    void setCurrentLimit(uint8_t limit_reg);
+
+    /**
+     * @brief Clear OCP and SCP fault flags by cycling output enable off/on
+     * This performs a soft reset of protection latches.
+     */
+    void clearFaults();
 
     // Public register shadow structure
     struct

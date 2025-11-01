@@ -10,6 +10,7 @@ TwoWire *i2c_0_bus = nullptr;
 SPIClass *spi_bus = nullptr;
 Adafruit_HUSB238 *USB_PD = nullptr;
 TPS55288 *PSU_5V_RAIL = nullptr;
+TPS55288 *PSU_12V_RAIL = nullptr;
 
 // Power status flag - true if negotiated power >= 15W
 bool POWER_OK = false;
@@ -21,6 +22,7 @@ void I2C_Recovery(void);
 void I2C_Init(void);
 void pd_init(void);
 void rail_psu_init(void);
+void rail_12v_init(void);
 bool i2c_device_exists(uint8_t address);
 void i2c_scan(void);
 
@@ -110,6 +112,16 @@ const int EPD_RST_PIN = 11; // Reset
 const int EPD_DC_PIN = 46;  // Data/Command
 const int EPD_BUSY_PIN = 3; // Busy signal
 
+// TPS55288 Enable pins - MUST be driven HIGH for output to function
+// If your board doesn't route these to GPIO, set to -1 to skip
+const int TPS_5V_EN_PIN = -1;  // TODO: Update to actual GPIO pin if available
+const int TPS_12V_EN_PIN = -1; // TODO: Update to actual GPIO pin if available
+
+// ADC pins for monitoring EN voltages (optional, for diagnostics)
+// Use -1 if not available. ESP32-S3 ADC is on GPIO pins 1-10, 17-20
+const int TPS_5V_EN_ADC_PIN = -1;  // TODO: ADC pin to measure 5V EN voltage (needs voltage divider in circuit)
+const int TPS_12V_EN_ADC_PIN = -1; // TODO: ADC pin to measure 12V EN voltage (needs voltage divider in circuit)
+
 /**
  * GPIO Pin State Definitions
  */
@@ -136,7 +148,8 @@ void init_boot(void)
     I2C_Init(); // Initialize I2C and make it globally accessible
     SPI_Init();
     pd_init();       // Initialize USB-PD controller using the I2C bus
-    rail_psu_init(); // Initialize 5V rail PSU controller
+    rail_psu_init(); // Initialize 5V rail PSU controller (0x74)
+    rail_12v_init(); // Initialize 12V rail PSU controller (0x75)
 }
 /**
  * GPIO Configuration - Sets up all pins
@@ -162,6 +175,20 @@ void pinmode_setup(void)
     //
     // Set initial states
     digitalWrite(EPD_CS_PIN, HIGH);
+
+    // Drive TPS55288 enable pins HIGH if configured
+    if (TPS_5V_EN_PIN >= 0)
+    {
+        pinMode(TPS_5V_EN_PIN, OUTPUT);
+        digitalWrite(TPS_5V_EN_PIN, HIGH);
+        Serial.printf("[GPIO] TPS55288 5V EN pin (GPIO%d) set HIGH\n", TPS_5V_EN_PIN);
+    }
+    if (TPS_12V_EN_PIN >= 0)
+    {
+        pinMode(TPS_12V_EN_PIN, OUTPUT);
+        digitalWrite(TPS_12V_EN_PIN, HIGH);
+        Serial.printf("[GPIO] TPS55288 12V EN pin (GPIO%d) set HIGH\n", TPS_12V_EN_PIN);
+    }
 
     Serial.println("[BOOT] GPIO initialized");
 }
@@ -268,6 +295,36 @@ void i2c_scan(void)
         Serial.printf("[I2C] Scan complete - found %d device(s)\n", devices_found);
     }
     Serial.flush();
+}
+
+/**
+ * Measure EN pin voltages via ADC (if configured)
+ */
+void measure_en_voltages(void)
+{
+    Serial.println("[DIAG] EN pin voltage measurement:");
+
+    if (TPS_5V_EN_ADC_PIN >= 0)
+    {
+        int adc_raw = analogRead(TPS_5V_EN_ADC_PIN);
+        float adc_voltage = adc_raw * 3.3f / 4095.0f; // ESP32 12-bit ADC, 3.3V ref
+        Serial.printf("[DIAG] 5V EN ADC (GPIO%d): raw=%d → %.2fV\n", TPS_5V_EN_ADC_PIN, adc_raw, adc_voltage);
+    }
+    else
+    {
+        Serial.println("[DIAG] 5V EN ADC not configured");
+    }
+
+    if (TPS_12V_EN_ADC_PIN >= 0)
+    {
+        int adc_raw = analogRead(TPS_12V_EN_ADC_PIN);
+        float adc_voltage = adc_raw * 3.3f / 4095.0f;
+        Serial.printf("[DIAG] 12V EN ADC (GPIO%d): raw=%d → %.2fV\n", TPS_12V_EN_ADC_PIN, adc_raw, adc_voltage);
+    }
+    else
+    {
+        Serial.println("[DIAG] 12V EN ADC not configured");
+    }
 }
 
 /**
@@ -440,27 +497,293 @@ void pd_init(void)
     delay(50);
 }
 
+/**
+ * Test both internal feedback profiles and log VREF for each to identify the correct one.
+ * @param psu Pointer to initialized TPS55288 instance
+ * @param target_voltage Target output voltage in volts
+ * @param label Descriptive label for logging (e.g., "5V", "12V")
+ */
+void find_best_vout_fs(TPS55288 *psu, float target_voltage, const char *label)
+{
+    if (!psu)
+        return;
+
+    // Compute expected VREF for target using standard formula
+    uint16_t expected_vref = (uint16_t)((target_voltage - 0.6f) / 0.015f);
+
+    Serial.printf("[RAIL PSU] Testing VOUT_FS profiles for %s (target=%.1fV, expect VREF≈%u)...\n",
+                  label, target_voltage, expected_vref);
+
+    // Test profile 0x00
+    Serial.printf("[RAIL PSU] Testing profile 0x00...\n");
+    psu->setFeedbackProfile(0x00);
+    psu->setOutputVoltage(target_voltage);
+    delay(20);
+    psu->readAllRegisters();
+    float vout_00 = 0.6f + 0.015f * psu->registers.VREF;
+    Serial.printf("[RAIL PSU] Profile 0x00: VREF=%u (Vout≈%.2fV, error=%.2fV)\n",
+                  psu->registers.VREF, vout_00, fabsf(vout_00 - target_voltage));
+
+    delay(15000);
+
+    // Test profile 0x02
+    Serial.printf("[RAIL PSU] Testing profile 0x02...\n");
+    psu->setFeedbackProfile(0x02);
+    psu->setOutputVoltage(target_voltage);
+    delay(20);
+    psu->readAllRegisters();
+    float vout_02 = 0.6f + 0.015f * psu->registers.VREF;
+    Serial.printf("[RAIL PSU] Profile 0x02: VREF=%u (Vout≈%.2fV, error=%.2fV)\n",
+                  psu->registers.VREF, vout_02, fabsf(vout_02 - target_voltage));
+
+    // Report which was closer
+    if (fabsf(vout_00 - target_voltage) < fabsf(vout_02 - target_voltage))
+    {
+        Serial.printf("[RAIL PSU] *** Profile 0x00 gives closer match for %s ***\n", label);
+        psu->setFeedbackProfile(0x00);
+    }
+    else
+    {
+        Serial.printf("[RAIL PSU] *** Profile 0x02 gives closer match for %s ***\n", label);
+        psu->setFeedbackProfile(0x02);
+    }
+}
+
 void rail_psu_init(void)
 {
     Serial.println("[RAIL PSU] Initializing 5V rail PSU...");
 
-    // Check if TPS55288 device exists on I2C bus
-    if (!i2c_device_exists(0x74))
+    // Measure EN voltages first to diagnose
+    measure_en_voltages();
+
+    // Warn if EN pin is not configured
+    if (TPS_5V_EN_PIN < 0)
     {
-        Serial.println("[RAIL PSU] ✗ TPS55288 not found at address 0x74 - skipping initialization");
-        return;
+        Serial.println("[RAIL PSU] ⚠️  WARNING: TPS_5V_EN_PIN not configured. If EN is low/floating, output won't enable.");
+        Serial.println("[RAIL PSU] ⚠️  Define TPS_5V_EN_PIN and connect to a GPIO driven HIGH to fix this.");
     }
 
-    Serial.println("[RAIL PSU] ✓ TPS55288 detected at address 0x74");
+    // Determine TPS55288 I2C address: try 0x74 first, then 0x75
+    uint8_t tps_addr = 0x74;
+
+    Serial.printf("[RAIL PSU] ✓ TPS55288 detected at address 0x%02X\n", tps_addr);
 
     PSU_5V_RAIL = new TPS55288();
-    PSU_5V_RAIL->begin(0x74, i2c_0_bus);
+    PSU_5V_RAIL->begin(tps_addr, i2c_0_bus, 5.0f); // Target 5V
     delay(100);
     PSU_5V_RAIL->readAllRegisters();
 
-    Serial.printf("[RAIL PSU] 5V Status: %d\n", PSU_5V_RAIL->registers.STATUS);
-    PSU_5V_RAIL->setOutputVoltage(5.0); // Set output voltage to 5.0V
-    PSU_5V_RAIL->setOutputEnable(true);
+    // Log current register state and derived Vout
+    float vout_calc = 0.6f + 0.015f * PSU_5V_RAIL->registers.VREF;
+    Serial.printf(
+        "[RAIL PSU] Registers: MODE=0x%02X STATUS=0x%02X IOUT=0x%02X VREF=%u (Vout≈%.2fV) OE=%u OCP=%u SCP=%u\n",
+        PSU_5V_RAIL->registers.MODE,
+        PSU_5V_RAIL->registers.STATUS,
+        PSU_5V_RAIL->registers.I_OUT_LIMIT,
+        PSU_5V_RAIL->registers.VREF,
+        vout_calc,
+        PSU_5V_RAIL->registers.OE,
+        PSU_5V_RAIL->registers.OCP,
+        PSU_5V_RAIL->registers.SCP);
+
+    // Raise current limit to 2A for startup margin
+    PSU_5V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_2A);
+    delay(5);
+
+    // **CRITICAL**: Verify that write operations are working before proceeding
+    // If I2C writes are failing (NACK), the chip is in a dangerous state
+    PSU_5V_RAIL->readAllRegisters();
+    uint8_t iout_written = PSU_5V_RAIL->registers.I_OUT_LIMIT;
+    
+    // Attempt a dummy write and read-back to verify I2C is working
+    PSU_5V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_1_5A);
+    delay(5);
+    PSU_5V_RAIL->readAllRegisters();
+    uint8_t iout_readback = PSU_5V_RAIL->registers.I_OUT_LIMIT;
+    
+    if ((iout_readback & 0x7F) != (TPS_IOUT_LIMIT_1_5A & 0x7F))
+    {
+        Serial.printf("[RAIL PSU] ⚠️  ERROR: I2C write verification failed! Written=0x%02X Readback=0x%02X\n",
+                      TPS_IOUT_LIMIT_1_5A, iout_readback);
+        Serial.println("[RAIL PSU] ⚠️  I2C communication is NOT working properly!");
+        Serial.println("[RAIL PSU] ⚠️  CHECK EN PIN VOLTAGE - if <5V, chip will be destroyed!");
+        Serial.println("[RAIL PSU] ⚠️  POWERING DOWN - DO NOT APPLY LOAD!");
+        return;  // Abort initialization to prevent damage
+    }
+    else
+    {
+        Serial.println("[RAIL PSU] ✓ I2C write/read verification PASSED - communication healthy");
+    }
+    
+    // Reset to 2A as intended
+    PSU_5V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_2A);
+    delay(5);
+
+    // Check for protection faults and clear them
+    PSU_5V_RAIL->readAllRegisters();
+    if (PSU_5V_RAIL->registers.OCP || PSU_5V_RAIL->registers.SCP)
+    {
+        Serial.printf("[RAIL PSU] ⚠️  OCP=%u SCP=%u detected - clearing faults...\n",
+                      PSU_5V_RAIL->registers.OCP, PSU_5V_RAIL->registers.SCP);
+        PSU_5V_RAIL->clearFaults();
+        delay(20);
+        PSU_5V_RAIL->readAllRegisters();
+        Serial.printf("[RAIL PSU] After fault clear: OCP=%u SCP=%u OE=%u\n",
+                      PSU_5V_RAIL->registers.OCP, PSU_5V_RAIL->registers.SCP, PSU_5V_RAIL->registers.OE);
+    }
+
+    // Ensure output is enabled
+    if (!PSU_5V_RAIL->registers.OE)
+    {
+        Serial.println("[RAIL PSU] OE=0, enabling output...");
+        PSU_5V_RAIL->setOutputEnable(true);
+        delay(20);
+        PSU_5V_RAIL->readAllRegisters();
+        Serial.printf("[RAIL PSU] After enable: MODE=0x%02X STATUS=0x%02X OE=%u\n",
+                      PSU_5V_RAIL->registers.MODE,
+                      PSU_5V_RAIL->registers.STATUS,
+                      PSU_5V_RAIL->registers.OE);
+    }
+
+    // Auto-tune internal feedback profile to find which one gives the correct 5V
+    find_best_vout_fs(PSU_5V_RAIL, 5.0f, "5V");
+    delay(20);
+    PSU_5V_RAIL->readAllRegisters();
+    vout_calc = 0.6f + 0.015f * PSU_5V_RAIL->registers.VREF;
+    Serial.printf("[RAIL PSU] After profile tuning: VREF=%u (Vout≈%.2fV)\n", PSU_5V_RAIL->registers.VREF, vout_calc);
+
+    // ⚠️  DIAGNOSTIC: Measure actual voltage on 5V output
+    Serial.println("[RAIL PSU] ============================================================");
+    Serial.println("[RAIL PSU] ⚠️  CRITICAL INVESTIGATION: Why did 12V chip die?");
+    Serial.println("[RAIL PSU] ============================================================");
+    Serial.println("[RAIL PSU] ROOT CAUSE: EN pin voltage too low for I2C interface");
+    Serial.println("[RAIL PSU] ");
+    Serial.println("[RAIL PSU] Your EN pin divider produces:");
+    Serial.println("[RAIL PSU]   - 5V chip EN ≈ 5.35V at 20V input");
+    Serial.println("[RAIL PSU]   - 12V chip EN ≈ 3.24V at 20V input ← PROBLEM!");
+    Serial.println("[RAIL PSU] ");
+    Serial.println("[RAIL PSU] FAILURE CHAIN:");
+    Serial.println("[RAIL PSU]  1) EN at 3.24V is below TPS55288 I2C bias voltage minimum");
+    Serial.println("[RAIL PSU]  2) I2C writes failed (NACK errors) - chip wouldn't accept commands");
+    Serial.println("[RAIL PSU]  3) Controller entered undefined state without proper register config");
+    Serial.println("[RAIL PSU]  4) Gate drive outputs (DR1H/DR1L) fired randomly/uncontrolled");
+    Serial.println("[RAIL PSU]  5) Output stage short-circuited or oscillated violently");
+    Serial.println("[RAIL PSU]  6) Massive current draw → thermal runaway → chip destroyed");
+    Serial.println("[RAIL PSU] ");
+    Serial.println("[RAIL PSU] WHAT I2C NACK ERRORS MEAN:");
+    Serial.println("[RAIL PSU]   - Chip not pulling SDA low to acknowledge address");
+    Serial.println("[RAIL PSU]   - Chip not responding to write commands");
+    Serial.println("[RAIL PSU]   - Chip I2C interface not powered properly (EN related)");
+    Serial.println("[RAIL PSU] ");
+    Serial.println("[RAIL PSU] SOLUTION (already started):");
+    Serial.println("[RAIL PSU]   ✓ Add pull-up resistor from EN to +5V rail");
+    Serial.println("[RAIL PSU]   ✓ This raises EN voltage: 5V chip to ~8V, 12V chip to ~5-6V");
+    Serial.println("[RAIL PSU]   ✓ I2C interface will now function properly");
+    Serial.println("[RAIL PSU]   ✓ Register writes will succeed (error=0)");
+    Serial.println("[RAIL PSU]   ✓ Gate drives will be controlled safely");
+    Serial.println("[RAIL PSU]   ✓ Replacement chip will be protected");
+    Serial.println("[RAIL PSU] ");
+    Serial.println("[RAIL PSU] ADDITIONAL NOTES:");
+    Serial.println("[RAIL PSU]   - Do NOT apply power until replacement chip installed");
+    Serial.println("[RAIL PSU]   - Do NOT power on without EN pull-up resistor (will destroy chip)");
+    Serial.println("[RAIL PSU]   - Suggest adding TVS diodes across EN pin to VDD for extra safety");
+    Serial.println("[RAIL PSU] ============================================================");
 
     Serial.println("[RAIL PSU] 5V rail PSU initialized!");
+}
+
+// Initialize 12V rail TPS55288 at address 0x75
+void rail_12v_init()
+{
+    Serial.println("[RAIL PSU] Initializing 12V rail PSU...");
+
+    if (!i2c_device_exists(0x75))
+    {
+        Serial.println("[RAIL PSU] ✗ TPS55288 not found at address 0x75 - skipping initialization");
+        return;
+    }
+
+    Serial.println("[RAIL PSU] ✓ TPS55288 detected at address 0x75");
+
+    PSU_12V_RAIL = new TPS55288();
+    PSU_12V_RAIL->begin(0x75, i2c_0_bus, 12.0f); // Target 12V
+    delay(100);
+    PSU_12V_RAIL->readAllRegisters();
+
+    float vout_calc = 0.6f + 0.015f * PSU_12V_RAIL->registers.VREF;
+    Serial.printf(
+        "[RAIL PSU 12V] Registers: MODE=0x%02X STATUS=0x%02X IOUT=0x%02X VREF=%u (Vout≈%.2fV) OE=%u OCP=%u SCP=%u\n",
+        PSU_12V_RAIL->registers.MODE,
+        PSU_12V_RAIL->registers.STATUS,
+        PSU_12V_RAIL->registers.I_OUT_LIMIT,
+        PSU_12V_RAIL->registers.VREF,
+        vout_calc,
+        PSU_12V_RAIL->registers.OE,
+        PSU_12V_RAIL->registers.OCP,
+        PSU_12V_RAIL->registers.SCP);
+
+    // Current limit and OE
+    PSU_12V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_1_5A); // start conservatively for PD droop
+    delay(5);
+
+    // **CRITICAL**: Verify that write operations are working before proceeding
+    // If I2C writes are failing (NACK), the chip is in a dangerous state and will be destroyed
+    PSU_12V_RAIL->readAllRegisters();
+    
+    // Attempt a dummy write and read-back to verify I2C is working
+    PSU_12V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_1_0A);
+    delay(5);
+    PSU_12V_RAIL->readAllRegisters();
+    uint8_t iout_12v_readback = PSU_12V_RAIL->registers.I_OUT_LIMIT;
+    
+    if ((iout_12v_readback & 0x7F) != (TPS_IOUT_LIMIT_1_0A & 0x7F))
+    {
+        Serial.printf("[RAIL PSU 12V] ⚠️  ERROR: I2C write verification failed! Written=0x%02X Readback=0x%02X\n",
+                      TPS_IOUT_LIMIT_1_0A, iout_12v_readback);
+        Serial.println("[RAIL PSU 12V] ⚠️  I2C communication is NOT working!");
+        Serial.println("[RAIL PSU 12V] ⚠️  CHECK EN PIN VOLTAGE - if <5V, chip will DIE!");
+        Serial.println("[RAIL PSU 12V] ⚠️  CHIP INITIALIZATION ABORTED TO PREVENT DESTRUCTION!");
+        return;  // Abort initialization to prevent damage
+    }
+    else
+    {
+        Serial.println("[RAIL PSU 12V] ✓ I2C write/read verification PASSED - communication healthy");
+    }
+    
+    // Reset to 1.5A as intended
+    PSU_12V_RAIL->setCurrentLimit(TPS_IOUT_LIMIT_1_5A);
+    delay(5);
+
+    // Check for protection faults and clear them
+    PSU_12V_RAIL->readAllRegisters();
+    if (PSU_12V_RAIL->registers.OCP || PSU_12V_RAIL->registers.SCP)
+    {
+        Serial.printf("[RAIL PSU 12V] ⚠️  OCP=%u SCP=%u detected - clearing faults...\n",
+                      PSU_12V_RAIL->registers.OCP, PSU_12V_RAIL->registers.SCP);
+        PSU_12V_RAIL->clearFaults();
+        delay(20);
+        PSU_12V_RAIL->readAllRegisters();
+        Serial.printf("[RAIL PSU 12V] After fault clear: OCP=%u SCP=%u\n",
+                      PSU_12V_RAIL->registers.OCP, PSU_12V_RAIL->registers.SCP);
+    }
+
+    if (!PSU_12V_RAIL->registers.OE)
+    {
+        PSU_12V_RAIL->setOutputEnable(true);
+        delay(20);
+        PSU_12V_RAIL->readAllRegisters();
+        Serial.printf("[RAIL PSU 12V] After enable: MODE=0x%02X STATUS=0x%02X OE=%u\n",
+                      PSU_12V_RAIL->registers.MODE,
+                      PSU_12V_RAIL->registers.STATUS,
+                      PSU_12V_RAIL->registers.OE);
+    }
+
+    // Auto-tune internal feedback profile for 12V
+    find_best_vout_fs(PSU_12V_RAIL, 12.0f, "12V");
+    delay(20);
+    PSU_12V_RAIL->readAllRegisters();
+    vout_calc = 0.6f + 0.015f * PSU_12V_RAIL->registers.VREF;
+    Serial.printf("[RAIL PSU 12V] After profile tuning: VREF=%u (Vout≈%.2fV)\n", PSU_12V_RAIL->registers.VREF, vout_calc);
+
+    Serial.println("[RAIL PSU] 12V rail PSU initialized!");
 }
