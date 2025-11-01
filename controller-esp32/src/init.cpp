@@ -9,6 +9,9 @@ TwoWire *i2c_0_bus = nullptr;
 SPIClass *spi_bus = nullptr;
 Adafruit_HUSB238 *USB_PD = nullptr;
 
+// Power status flag - true if negotiated power >= 15W
+bool POWER_OK = false;
+
 // Forward declarations
 void pinmode_setup(void);
 void SPI_Init(void);
@@ -261,18 +264,46 @@ void pd_init(void)
     HUSB238_VoltageSetting current_voltage = USB_PD->getPDSrcVoltage();
     uint8_t current_v = voltage_to_v(current_voltage);
 
-    Serial.printf("[USB-PD] Current voltage: %dV, target: 20V\n", current_v);
+    Serial.printf("[USB-PD] Current voltage: %dV\n", current_v);
     delay(50);
 
-    // Only send voltage change command if not already at 20V
-    // Note: HUSB238 doesn't like receiving same PDO request twice - it can lock up
-    if (current_v != 20)
+    // Find highest available voltage
+    HUSB238_PDSelection best_pdo = PD_SRC_5V;
+    uint8_t best_voltage = 5;
+
+    // Check voltages from highest to lowest
+    const HUSB238_PDSelection pdos[] = {PD_SRC_20V, PD_SRC_18V, PD_SRC_15V, PD_SRC_12V, PD_SRC_9V, PD_SRC_5V};
+    const uint8_t voltages[] = {20, 18, 15, 12, 9, 5};
+
+    Serial.println(F("[USB-PD] Scanning available voltages..."));
+    for (int i = 0; i < 6; i++)
     {
-        Serial.println(F("[USB-PD] Requesting 20V..."));
+        if (USB_PD->isVoltageDetected(pdos[i]))
+        {
+            uint16_t current_ma = current_to_ma(USB_PD->currentDetected(pdos[i]));
+            Serial.printf("\t%dV @ %dmA available\n", voltages[i], current_ma);
+
+            // Select the first (highest) available voltage
+            if (best_voltage == 5 || voltages[i] > best_voltage)
+            {
+                best_pdo = pdos[i];
+                best_voltage = voltages[i];
+            }
+        }
+    }
+
+    Serial.printf("[USB-PD] Selected: %dV (highest available)\n", best_voltage);
+    delay(50);
+
+    // Only send voltage change command if not already at target
+    // Note: HUSB238 doesn't like receiving same PDO request twice - it can lock up
+    if (current_v != best_voltage)
+    {
+        Serial.printf("[USB-PD] Requesting %dV...\n", best_voltage);
         delay(50);
 
-        // Select 20V PDO
-        USB_PD->selectPD(PD_SRC_20V);
+        // Select best PDO
+        USB_PD->selectPD(best_pdo);
         delay(100);
 
         // Send request command
@@ -283,7 +314,7 @@ void pd_init(void)
     }
     else
     {
-        Serial.println(F("[USB-PD] Already at 20V"));
+        Serial.printf("[USB-PD] Already at %dV (no change needed)\n", best_voltage);
     }
 
     // Display final voltage status
@@ -320,7 +351,21 @@ void pd_init(void)
     }
     Serial.println(")");
 
-    Serial.printf("[USB-PD] Initialization complete! Power: %dW\n", final_v * final_ma / 1000);
+    uint16_t power_w = final_v * final_ma / 1000;
+    Serial.printf("[USB-PD] Initialization complete! Power: %dW\n", power_w);
+
+    // Set global power status flag
+    POWER_OK = (power_w >= 15);
+
+    if (POWER_OK)
+    {
+        Serial.println("[USB-PD] ✓ POWER_OK: Sufficient power available");
+    }
+    else
+    {
+        Serial.printf("[USB-PD] ✗ WARNING: Insufficient power (%dW < 15W required)\n", power_w);
+    }
+
     Serial.flush();
     delay(50);
 }
