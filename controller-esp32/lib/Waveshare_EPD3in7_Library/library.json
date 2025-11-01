@@ -1,0 +1,42 @@
+{
+  "name": "Waveshare EPD 3.7 inch",
+  "version": "1.0.0",
+  "description": "Driver library for Waveshare 3.7 inch e-Paper display (EPD3in7)",
+  "keywords": [
+    "display",
+    "e-paper",
+    "epd",
+    "waveshare",
+    "3.7inch",
+    "monochrome",
+    "4-grayscale"
+  ],
+  "authors": [
+    {
+      "name": "Waveshare",
+      "url": "https://www.waveshare.com"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/waveshare/e-Paper.git"
+  },
+  "license": "BSD",
+  "frameworks": [
+    "arduino",
+    "esp-idf"
+  ],
+  "platforms": [
+    "espressif32",
+    "espressif8266",
+    "atmelavr"
+  ],
+  "dependencies": [],
+  "examples": [
+    {
+      "name": "EPD_3in7_test",
+      "base": "examples",
+      "files": ["EPD_3in7_test.ino"]
+    }
+  ]
+}

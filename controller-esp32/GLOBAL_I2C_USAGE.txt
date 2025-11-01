@@ -1,0 +1,42 @@
+/**
+ * Example: Using the global I2C bus from other files
+ * 
+ * After calling init_boot(), the i2c_bus pointer is available globally.
+ */
+
+// In any .cpp file that needs I2C access, add these lines at the top:
+#include <Wire.h>
+
+// Declare the external global variable
+extern TwoWire* i2c_bus;
+
+// Then you can use it like this:
+void example_use_i2c() {
+    // Option 1: Use the global pointer
+    i2c_bus->beginTransmission(0x48);
+    i2c_bus->write(0x00);
+    i2c_bus->endTransmission();
+    
+    // Option 2: Or just use Wire directly (same instance)
+    Wire.beginTransmission(0x48);
+    Wire.write(0x00);
+    Wire.endTransmission();
+    
+    // Both work the same way since i2c_bus points to &Wire
+}
+
+// Example: I2C scanner using the global instance
+void scan_i2c_devices() {
+    Serial.println("\n=== I2C Scanner ===");
+    uint8_t count = 0;
+    
+    for (uint8_t addr = 1; addr < 127; addr++) {
+        i2c_bus->beginTransmission(addr);
+        if (i2c_bus->endTransmission() == 0) {
+            Serial.printf("✓ Device at 0x%02X\n", addr);
+            count++;
+        }
+    }
+    
+    Serial.printf("Found %d devices\n\n", count);
+}
