@@ -2,12 +2,14 @@
 #include <Wire.h>
 #include <SPI.h>
 #include "DEV_Config.h"
+#include "TPS55288.h"
 #include "Adafruit_HUSB238.h"
 
 // Global bus instances - accessible from anywhere
 TwoWire *i2c_0_bus = nullptr;
 SPIClass *spi_bus = nullptr;
 Adafruit_HUSB238 *USB_PD = nullptr;
+TPS55288 *PSU_5V_RAIL = nullptr;
 
 // Power status flag - true if negotiated power >= 15W
 bool POWER_OK = false;
@@ -18,6 +20,9 @@ void SPI_Init(void);
 void I2C_Recovery(void);
 void I2C_Init(void);
 void pd_init(void);
+void rail_psu_init(void);
+bool i2c_device_exists(uint8_t address);
+void i2c_scan(void);
 
 // Helper function to convert HUSB238_CurrentSetting enum to milliamps
 uint16_t current_to_ma(HUSB238_CurrentSetting current)
@@ -129,8 +134,9 @@ void init_boot(void)
 
     pinmode_setup();
     I2C_Init(); // Initialize I2C and make it globally accessible
-    pd_init();  // Initialize USB-PD controller using the I2C bus
     SPI_Init();
+    pd_init();       // Initialize USB-PD controller using the I2C bus
+    rail_psu_init(); // Initialize 5V rail PSU controller
 }
 /**
  * GPIO Configuration - Sets up all pins
@@ -218,6 +224,53 @@ void I2C_Recovery(void)
 }
 
 /**
+ * Check if an I2C device exists at the specified address
+ * @param address I2C device address to check
+ * @return true if device responds, false otherwise
+ */
+bool i2c_device_exists(uint8_t address)
+{
+    Wire.beginTransmission(address);
+    uint8_t error = Wire.endTransmission();
+
+    Serial.printf("[I2C] Device check at 0x%02X: error code = %d\n", address, error);
+
+    return (error == 0);
+}
+
+/**
+ * Scan I2C bus for all connected devices
+ */
+void i2c_scan(void)
+{
+    Serial.println("[I2C] Scanning I2C bus...");
+    uint8_t devices_found = 0;
+
+    for (uint8_t address = 1; address < 127; address++)
+    {
+        Wire.beginTransmission(address);
+        uint8_t error = Wire.endTransmission();
+
+        if (error == 0)
+        {
+            Serial.printf("[I2C] ✓ Device found at address 0x%02X\n", address);
+            devices_found++;
+        }
+        delay(1); // Small delay between checks
+    }
+
+    if (devices_found == 0)
+    {
+        Serial.println("[I2C] ✗ No I2C devices found!");
+    }
+    else
+    {
+        Serial.printf("[I2C] Scan complete - found %d device(s)\n", devices_found);
+    }
+    Serial.flush();
+}
+
+/**
  * I2C Interface Initialization
  * Initializes I2C bus 0 with custom pins and makes it globally accessible
  */
@@ -241,11 +294,28 @@ void I2C_Init(void)
     Serial.printf("[I2C] Initialized I2C0 - SDA: GPIO%d, SCL: GPIO%d, Speed: 100kHz\n",
                   I2C_0_SDA_PIN, I2C_0_SCL_PIN);
     Serial.flush();
+
+    // Give I2C devices time to be ready
+    delay(100);
+
+    // Scan the I2C bus to see what's connected
+    i2c_scan();
 }
 
 void pd_init(void)
 {
     Serial.println("[USB-PD] Starting PD initialization...");
+    delay(50);
+
+    // Check if HUSB238 device exists on I2C bus
+    Serial.printf("[USB-PD] Checking for HUSB238 at address 0x%02X...\n", HUSB238_I2CADDR_DEFAULT);
+    if (!i2c_device_exists(HUSB238_I2CADDR_DEFAULT))
+    {
+        Serial.printf("[USB-PD] ✗ HUSB238 not found at address 0x%02X - skipping initialization\n", HUSB238_I2CADDR_DEFAULT);
+        return;
+    }
+
+    Serial.printf("[USB-PD] ✓ HUSB238 detected at address 0x%02X\n", HUSB238_I2CADDR_DEFAULT);
 
     // Create Adafruit_HUSB238 instance
     USB_PD = new Adafruit_HUSB238();
@@ -368,4 +438,29 @@ void pd_init(void)
 
     Serial.flush();
     delay(50);
+}
+
+void rail_psu_init(void)
+{
+    Serial.println("[RAIL PSU] Initializing 5V rail PSU...");
+
+    // Check if TPS55288 device exists on I2C bus
+    if (!i2c_device_exists(0x74))
+    {
+        Serial.println("[RAIL PSU] ✗ TPS55288 not found at address 0x74 - skipping initialization");
+        return;
+    }
+
+    Serial.println("[RAIL PSU] ✓ TPS55288 detected at address 0x74");
+
+    PSU_5V_RAIL = new TPS55288();
+    PSU_5V_RAIL->begin(0x74, i2c_0_bus);
+    delay(100);
+    PSU_5V_RAIL->readAllRegisters();
+
+    Serial.printf("[RAIL PSU] 5V Status: %d\n", PSU_5V_RAIL->registers.STATUS);
+    PSU_5V_RAIL->setOutputVoltage(5.0); // Set output voltage to 5.0V
+    PSU_5V_RAIL->setOutputEnable(true);
+
+    Serial.println("[RAIL PSU] 5V rail PSU initialized!");
 }

@@ -19,7 +19,7 @@
 | MCU | microcontroller                          | ESP32‑S3‑WROOM‑1      | 1        |              | plenty of I/O and processing power for the task        |
 | MCU | rtc module                               | NXP PCF85263ATL/AX    | 1        | I2C          | for scheduled temperature changes, logging             |
 | Pwr | USB PD power sink controller             | Hynetek HUSB238_002DD | 1        | USB‑C PD/I2C | negotiates PD; status via I2C                          |
-| Pwr | 5 V rail PSU                             | TI TPS63070           | 1        | Power        | generates 5 V to power the controller and peripherals  |
+| Pwr | 5 V rail PSU                             | TI TPS55288           | 1        | Power        | generates 5 V to power the controller and peripherals  |
 | Pwr | 12 V rail PSU                            | TI TPS55288           | 1        | Power        | fixed 12 V for fans; buck‑boost works from 5–20 V VBUS |
 | Pwr | smart high‑side switch for heater        | BTS5215L              | 1        |              | drive heating pad                                      |
 | Pwr | H-bridge Peltier driver                  | TI DRV8873            | 1        |              | enables both cooling and heating                       |
