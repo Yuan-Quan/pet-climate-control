@@ -113,6 +113,8 @@ public:
         uint8_t OE;
         uint8_t OCP;
         uint8_t SCP;
+        uint8_t UVLO;
+        uint8_t OTSD;
     } registers;
 
 private:

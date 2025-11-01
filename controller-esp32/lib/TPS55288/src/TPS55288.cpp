@@ -94,10 +94,16 @@ void TPS55288::readAllRegisters()
     registers.MODE = readRegister(REG_MODE);
     registers.STATUS = readRegister(REG_STATUS);
 
-    // Extract status bits
+    // Extract status bits from STATUS register
+    // Bit 7: SCP (Short Circuit Protection)
+    // Bit 6: OCP (Overcurrent Protection)
+    // Bit 5: UVLO (Undervoltage Lockout)
+    // Bit 4: OTSD (Overtemperature Shutdown)
     registers.OE = (registers.MODE >> 7) & 0x01;
-    registers.OCP = (registers.STATUS >> 6) & 0x01;
     registers.SCP = (registers.STATUS >> 7) & 0x01;
+    registers.OCP = (registers.STATUS >> 6) & 0x01;
+    registers.UVLO = (registers.STATUS >> 5) & 0x01;
+    registers.OTSD = (registers.STATUS >> 4) & 0x01;
 }
 
 void TPS55288::setOutputEnable(bool enable)
