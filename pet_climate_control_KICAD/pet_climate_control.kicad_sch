@@ -880,6 +880,115 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "easyeda2kicad:0603WAF220JT5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0603WAF220JT5E"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:R0603"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C23345"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF220JT5E_0_1"
+				(rectangle
+					(start -2.54 1.02)
+					(end 2.54 -1.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "0603WAF220JT5E_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "easyeda2kicad:0603WAF3301T5E"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -937,113 +1046,6 @@
 				)
 			)
 			(symbol "0603WAF3301T5E_0_1"
-				(rectangle
-					(start -2.54 1.02)
-					(end 2.54 -1.02)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "easyeda2kicad:0603WAF5103T5E"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "0603WAF5103T5E"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda2kicad:R0603"
-				(at 0 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_510KR-5103-1_C23192.html"
-				(at 0 -10.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC Part" "C23192"
-				(at 0 -12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "0603WAF5103T5E_0_1"
 				(rectangle
 					(start -2.54 1.02)
 					(end 2.54 -1.02)
@@ -1447,6 +1449,30 @@
 		)
 	)
 	(junction
+		(at 238.76 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2db79256-6eb2-4046-8b50-0254aa705417")
+	)
+	(junction
+		(at 246.38 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34ee2e9e-5502-4f6a-a7c4-1b60339e9df0")
+	)
+	(junction
+		(at 241.3 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3724f1c9-8aa9-4374-95e7-172b4ae67e3c")
+	)
+	(junction
+		(at 219.71 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a2376c9-3183-4aa2-a9db-b9e347043a6e")
+	)
+	(junction
 		(at 204.47 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1459,16 +1485,100 @@
 		(uuid "5f4f64d6-8fe0-4040-8267-a4330f9d9741")
 	)
 	(junction
+		(at 219.71 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "732dfd87-1443-4545-93b6-8751c614e7be")
+	)
+	(junction
+		(at 231.14 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9272b52b-8b3b-479d-bfee-6aa65fb97836")
+	)
+	(junction
+		(at 241.3 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98e8d63a-dbf7-4a47-afa4-c3710e69b562")
+	)
+	(junction
+		(at 231.14 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a46c0e12-7442-45a7-b158-c88f061f6da4")
+	)
+	(junction
+		(at 226.06 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9c50900-331c-498b-bf5a-8614a3cac27f")
+	)
+	(junction
+		(at 251.46 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf3bab75-4f77-42ed-b9ce-1ca963aa1584")
+	)
+	(junction
+		(at 232.41 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c43e9661-51fa-4cb0-8560-411f161b0c90")
+	)
+	(junction
+		(at 236.22 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c52ca8ac-76de-4e29-b8b1-37f5c7838737")
+	)
+	(junction
+		(at 226.06 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfcb95b9-d14b-4859-8c15-5861fed3001d")
+	)
+	(junction
+		(at 236.22 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d863c594-736c-4f2b-92df-3db33e89d82b")
+	)
+	(junction
+		(at 226.06 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5a9db18-68fe-43bf-8955-e03b756e9fe9")
+	)
+	(junction
+		(at 251.46 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8b6c488-9667-410a-bbbe-9c7e7364c553")
+	)
+	(junction
+		(at 238.76 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebc3822c-ebd5-4435-af08-8bca0fcdbb51")
+	)
+	(junction
 		(at 199.39 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec35ecc9-31cc-4fde-8cbd-9327519b1c50")
 	)
 	(junction
-		(at 201.93 83.82)
+		(at 226.06 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f1140419-d874-4dee-a1bd-328cfaad1d98")
+		(uuid "ed35f3c1-4c41-4b6c-b22a-911321affc29")
+	)
+	(junction
+		(at 232.41 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee818e13-028b-4a72-ba0d-f4d8090cf878")
 	)
 	(junction
 		(at 207.01 106.68)
@@ -1476,45 +1586,51 @@
 		(color 0 0 0 0)
 		(uuid "f170aa5b-fce3-4e54-86c4-0eb1e1a908c7")
 	)
-	(no_connect
-		(at 186.69 129.54)
-		(uuid "0760c797-c740-47bf-bf19-8ef1a750472b")
+	(junction
+		(at 246.38 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5b023f1-9bd2-4877-ab59-d6aa0c42f447")
 	)
 	(no_connect
 		(at 186.69 76.2)
 		(uuid "0ed9233b-60a9-41e4-8084-83ef709a40e6")
 	)
 	(no_connect
+		(at 186.69 86.36)
+		(uuid "1c480a33-a63a-47b7-baf6-09b898572c32")
+	)
+	(no_connect
 		(at 186.69 134.62)
 		(uuid "28317bdd-03d2-4b44-8038-1c0fd0d6358b")
 	)
 	(no_connect
-		(at 186.69 132.08)
-		(uuid "3710d04b-9879-4e51-966b-618e0dfd9120")
+		(at 186.69 129.54)
+		(uuid "34f7b692-ae9b-4407-892e-f688b5d0f9eb")
 	)
 	(no_connect
 		(at 186.69 66.04)
 		(uuid "379d9c81-547c-4951-a713-fee3da94e974")
 	)
 	(no_connect
-		(at 135.89 83.82)
-		(uuid "3d5defab-beb4-43c9-91eb-28ade7c153c5")
+		(at 186.69 88.9)
+		(uuid "3fc80738-6b9d-45f3-a3c3-15f0a62292ef")
 	)
 	(no_connect
-		(at 186.69 137.16)
-		(uuid "44201036-cf12-4cee-9640-516c48ea0cba")
+		(at 186.69 96.52)
+		(uuid "520ca861-d9ab-4d3d-b9a6-12730ae0bd68")
 	)
 	(no_connect
-		(at 135.89 91.44)
-		(uuid "4aa3d7ef-23c2-4b31-ad5f-07ac5028978a")
+		(at 186.69 93.98)
+		(uuid "5d99dcd7-3f2a-4705-9a12-a94d5a92815c")
 	)
 	(no_connect
-		(at 135.89 76.2)
-		(uuid "6ae08a4a-4fcc-4973-8387-aee80fcfdbbd")
+		(at 186.69 142.24)
+		(uuid "71295c5c-1190-4307-9ddf-d1b8a1683bf8")
 	)
 	(no_connect
-		(at 135.89 86.36)
-		(uuid "9cc27b70-72ec-415d-a654-cc807005d933")
+		(at 186.69 132.08)
+		(uuid "97bc7ebf-2b3e-46ee-8e5c-4ad4ea9c70bb")
 	)
 	(no_connect
 		(at 186.69 139.7)
@@ -1525,16 +1641,12 @@
 		(uuid "9f45a3fb-51b6-439a-87a8-e46fca086912")
 	)
 	(no_connect
-		(at 135.89 88.9)
-		(uuid "ce9e5fa2-6af3-436e-98b9-5accdf26fc5d")
+		(at 186.69 91.44)
+		(uuid "d09c3652-a0cd-4cf7-8242-aadde6a9c7e4")
 	)
 	(no_connect
-		(at 135.89 73.66)
-		(uuid "dbb295c4-f212-49d4-b837-4e567b8dabc7")
-	)
-	(no_connect
-		(at 186.69 127)
-		(uuid "eb9d6466-436d-4336-87c6-86b72ba7c71c")
+		(at 186.69 83.82)
+		(uuid "e0a8f2db-2551-4a50-92ab-649a89951865")
 	)
 	(no_connect
 		(at 186.69 68.58)
@@ -1543,6 +1655,16 @@
 	(no_connect
 		(at 186.69 73.66)
 		(uuid "f89d4883-9e41-4a45-ae1b-86e80be89771")
+	)
+	(wire
+		(pts
+			(xy 228.6 96.52) (xy 228.6 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042ed8dd-6372-49de-b824-c1bdfdc7c7dc")
 	)
 	(wire
 		(pts
@@ -1556,27 +1678,197 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 147.32) (xy 246.38 147.32)
+			(xy 219.71 134.62) (xy 223.52 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1093ae67-8d4e-4abb-a4f2-5705427249be")
+		(uuid "09ae68e3-6c22-44c4-be77-ca87d2e6002f")
 	)
 	(wire
 		(pts
-			(xy 186.69 83.82) (xy 201.93 83.82)
+			(xy 232.41 144.78) (xy 238.76 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1621272d-612a-49bf-b93f-d1616fcf1efb")
+		(uuid "1342834a-448b-434f-97e3-d80a88ab318a")
 	)
 	(wire
 		(pts
-			(xy 207.01 106.68) (xy 264.16 106.68)
+			(xy 231.14 96.52) (xy 233.68 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "163e3b01-cf09-44d1-87a4-0c517ac13826")
+	)
+	(wire
+		(pts
+			(xy 246.38 119.38) (xy 248.92 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19dcffe9-e2bb-4b97-a428-b370a861c5b1")
+	)
+	(wire
+		(pts
+			(xy 243.84 96.52) (xy 243.84 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a2acb0e-7639-4e0f-b2ec-68a11964b5c9")
+	)
+	(wire
+		(pts
+			(xy 228.6 119.38) (xy 228.6 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d73ad25-aa47-459c-99f6-ec448778a2bd")
+	)
+	(wire
+		(pts
+			(xy 236.22 96.52) (xy 238.76 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de9d572-1896-478e-8ef5-82224c8f0c90")
+	)
+	(wire
+		(pts
+			(xy 238.76 134.62) (xy 242.57 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21271486-3233-4a60-ab78-dd813d84a3a7")
+	)
+	(wire
+		(pts
+			(xy 251.46 109.22) (xy 256.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2473da31-f8e8-4fee-b023-5d4baea110a2")
+	)
+	(wire
+		(pts
+			(xy 226.06 144.78) (xy 232.41 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a301f00-1966-4f64-bf6e-30c2834055b6")
+	)
+	(wire
+		(pts
+			(xy 245.11 157.48) (xy 248.92 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aa985e2-d6d4-4c85-8b36-d69009432f30")
+	)
+	(wire
+		(pts
+			(xy 229.87 134.62) (xy 229.87 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cfbe4d1-30c7-46ba-8306-d820d42bfd7a")
+	)
+	(wire
+		(pts
+			(xy 229.87 157.48) (xy 229.87 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f3179e1-cd74-45d4-82b9-6affd208901d")
+	)
+	(wire
+		(pts
+			(xy 242.57 157.48) (xy 242.57 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "323121ee-8134-428a-ab40-ff1eff69d965")
+	)
+	(wire
+		(pts
+			(xy 241.3 96.52) (xy 243.84 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32eb2350-26fb-4b63-976a-d6c1edeb36eb")
+	)
+	(wire
+		(pts
+			(xy 246.38 96.52) (xy 248.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3498176d-a5da-46e2-9aae-e99649351b42")
+	)
+	(wire
+		(pts
+			(xy 226.06 119.38) (xy 228.6 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34f5e270-1873-4391-8192-190d4a686066")
+	)
+	(wire
+		(pts
+			(xy 226.06 157.48) (xy 229.87 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3831f953-7d24-4670-85fc-46742855d280")
+	)
+	(wire
+		(pts
+			(xy 238.76 96.52) (xy 238.76 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c8749bb-688c-4927-97d5-5ce150c17788")
+	)
+	(wire
+		(pts
+			(xy 207.01 106.68) (xy 226.06 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1586,13 +1878,143 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 144.78) (xy 246.38 144.78)
+			(xy 248.92 157.48) (xy 248.92 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42116524-2313-4a06-9849-b2c0a8102894")
+	)
+	(wire
+		(pts
+			(xy 241.3 109.22) (xy 246.38 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a91b10f-7542-43c7-92e9-71bb35286ea7")
+	)
+	(wire
+		(pts
+			(xy 226.06 147.32) (xy 219.71 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dfde650-b679-412d-b087-6356c4f9984b")
+	)
+	(wire
+		(pts
+			(xy 238.76 119.38) (xy 238.76 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e9874c0-f584-452f-a663-a6e20b4e7ebd")
+	)
+	(wire
+		(pts
+			(xy 226.06 96.52) (xy 228.6 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ea936fa-010a-4fce-841f-1247974c5fa4")
+	)
+	(wire
+		(pts
+			(xy 236.22 134.62) (xy 236.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f50cfd1-90f1-44ba-b891-f69b885f7788")
+	)
+	(wire
+		(pts
+			(xy 245.11 147.32) (xy 238.76 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6401ea10-3407-4376-a316-7ec7643a64d2")
+	)
+	(wire
+		(pts
+			(xy 199.39 144.78) (xy 219.71 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "649713c0-132d-4162-bef9-23f86543b901")
+	)
+	(wire
+		(pts
+			(xy 248.92 134.62) (xy 248.92 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69320de2-50f6-471d-beda-7ee05d07f32f")
+	)
+	(wire
+		(pts
+			(xy 232.41 134.62) (xy 236.22 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b7dc92a-df1b-47b3-82db-4dc571f382d2")
+	)
+	(wire
+		(pts
+			(xy 233.68 96.52) (xy 233.68 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dbadaea-c1f9-4545-8ef2-ecd35fa9a84a")
+	)
+	(wire
+		(pts
+			(xy 198.12 114.3) (xy 196.85 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f9c72a5-ba9c-4f58-9605-b1ae2ae95748")
+	)
+	(wire
+		(pts
+			(xy 238.76 157.48) (xy 242.57 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7231af3d-0908-42c0-b72a-c2ec7f29d296")
+	)
+	(wire
+		(pts
+			(xy 256.54 96.52) (xy 259.08 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "725e2943-1ccb-4108-b1db-0632576d14d9")
 	)
 	(wire
 		(pts
@@ -1606,13 +2028,73 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 83.82) (xy 205.74 83.82)
+			(xy 231.14 119.38) (xy 233.68 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "75d2f5d4-8903-4ebc-a993-07c2c6212332")
+		(uuid "7347034e-fa56-4ce8-847f-7c370541208b")
+	)
+	(wire
+		(pts
+			(xy 232.41 147.32) (xy 226.06 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "734b2b2c-c1ad-4e39-ab54-c161c71abb20")
+	)
+	(wire
+		(pts
+			(xy 243.84 119.38) (xy 243.84 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750d31f6-e34f-4450-ae1b-fde30474f531")
+	)
+	(wire
+		(pts
+			(xy 236.22 109.22) (xy 241.3 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b125994-2bc6-4f8b-b687-b2e35b4a23f0")
+	)
+	(wire
+		(pts
+			(xy 251.46 119.38) (xy 254 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "820a33cf-1994-447b-8bf2-edb76a5c2f0e")
+	)
+	(wire
+		(pts
+			(xy 236.22 106.68) (xy 241.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860b12c1-cf5e-4f4d-9fcf-3171201d20ff")
+	)
+	(wire
+		(pts
+			(xy 226.06 109.22) (xy 231.14 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89535a3a-aef6-4b4e-a858-6c04ed5e1ed1")
 	)
 	(wire
 		(pts
@@ -1636,6 +2118,66 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 106.68) (xy 236.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d442a4-0b68-400e-819f-a1be101a1d4d")
+	)
+	(wire
+		(pts
+			(xy 259.08 96.52) (xy 259.08 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "975c0a54-197c-4e03-9951-03a33d756a2c")
+	)
+	(wire
+		(pts
+			(xy 256.54 119.38) (xy 259.08 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9edc1082-44bf-4904-a584-334f06bf5aed")
+	)
+	(wire
+		(pts
+			(xy 236.22 119.38) (xy 238.76 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1c75dca-36a3-4dc7-b5b1-6eb1d4bd5aa4")
+	)
+	(wire
+		(pts
+			(xy 223.52 157.48) (xy 223.52 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5c8a763-c291-4f32-9198-8080d1e705ee")
+	)
+	(wire
+		(pts
+			(xy 245.11 134.62) (xy 248.92 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5dfa5c9-cf14-4128-b59c-d01b752c0b65")
+	)
+	(wire
+		(pts
 			(xy 186.69 147.32) (xy 204.47 147.32)
 		)
 		(stroke
@@ -1646,7 +2188,137 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 109.22) (xy 259.08 109.22)
+			(xy 219.71 157.48) (xy 223.52 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0615b7f-a4ff-4a5b-8bd1-6787ec68ad6c")
+	)
+	(wire
+		(pts
+			(xy 238.76 147.32) (xy 232.41 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b16eca16-2349-45cc-a888-5106ad5bedf2")
+	)
+	(wire
+		(pts
+			(xy 254 119.38) (xy 254 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2620bc2-204a-4ded-913c-85855fcdefc5")
+	)
+	(wire
+		(pts
+			(xy 219.71 147.32) (xy 204.47 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3b08dfb-6e17-4531-bd65-02014f164c54")
+	)
+	(wire
+		(pts
+			(xy 248.92 96.52) (xy 248.92 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b44b8c7a-7add-4049-93f7-cac7ef7e5a7a")
+	)
+	(wire
+		(pts
+			(xy 238.76 144.78) (xy 245.11 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5415a4b-f2ec-4a8a-9f48-87b4116b92ac")
+	)
+	(wire
+		(pts
+			(xy 219.71 144.78) (xy 226.06 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b90419bf-aceb-4ca5-bbcd-e0ee0cc0a328")
+	)
+	(wire
+		(pts
+			(xy 233.68 119.38) (xy 233.68 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0a4539-2c2e-4a38-a892-4fdc7ae8dac4")
+	)
+	(wire
+		(pts
+			(xy 232.41 157.48) (xy 236.22 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc6f7fef-f3c6-4bf5-bcd5-bae7c27c2d1f")
+	)
+	(wire
+		(pts
+			(xy 259.08 119.38) (xy 259.08 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6867bd-f80c-4933-b202-ff01017bdda5")
+	)
+	(wire
+		(pts
+			(xy 242.57 134.62) (xy 242.57 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc77299-2f75-4216-bc29-2f0dbe918b84")
+	)
+	(wire
+		(pts
+			(xy 223.52 134.62) (xy 223.52 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1f72816-8635-488e-82e7-20532e76b2af")
+	)
+	(wire
+		(pts
+			(xy 231.14 109.22) (xy 236.22 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2be7849-38c6-4a13-aa21-c3b7a2fd4c92")
+	)
+	(wire
+		(pts
+			(xy 212.09 109.22) (xy 226.06 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1654,9 +2326,129 @@
 		)
 		(uuid "c87aa165-d017-4639-80e2-7c99ebf7852b")
 	)
+	(wire
+		(pts
+			(xy 254 96.52) (xy 254 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb88be5a-effc-4ac3-bef3-d2e43a71a09e")
+	)
+	(wire
+		(pts
+			(xy 226.06 106.68) (xy 231.14 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7fa820-4d2e-47da-8061-75700aa4f15e")
+	)
+	(wire
+		(pts
+			(xy 241.3 106.68) (xy 246.38 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb56c87-62e5-4ef7-ad58-afc24e717902")
+	)
+	(wire
+		(pts
+			(xy 251.46 106.68) (xy 256.54 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1148b56-e170-4a4f-ab15-a78a3d87daf2")
+	)
+	(wire
+		(pts
+			(xy 248.92 119.38) (xy 248.92 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d315e8fe-815c-462f-83da-340cdbbfceaa")
+	)
+	(wire
+		(pts
+			(xy 246.38 109.22) (xy 251.46 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7a666ac-7fd4-4a15-bdb9-7f4780a538d3")
+	)
+	(wire
+		(pts
+			(xy 226.06 134.62) (xy 229.87 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88b9f23-a953-4e74-9786-e34f9ea9f970")
+	)
+	(wire
+		(pts
+			(xy 241.3 119.38) (xy 243.84 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbe6008e-515c-4626-8663-8872d9638f3a")
+	)
+	(wire
+		(pts
+			(xy 198.12 111.76) (xy 196.85 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e365b039-0a2a-4f12-aebb-fdc32d9b173a")
+	)
+	(wire
+		(pts
+			(xy 246.38 106.68) (xy 251.46 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e610bbe3-0937-42d3-afcb-612e1e6bd3fd")
+	)
+	(wire
+		(pts
+			(xy 236.22 157.48) (xy 236.22 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6ea4261-cc89-4902-be84-a275bc9b910e")
+	)
+	(wire
+		(pts
+			(xy 251.46 96.52) (xy 254 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f02972f2-b24f-4c62-8b67-0a2a2920b5c3")
+	)
 	(global_label "SDA_RTC"
 		(shape input)
-		(at 234.95 106.68 90)
+		(at 238.76 101.6 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1666,7 +2458,29 @@
 		)
 		(uuid "02076c5b-9dfb-4583-ae83-d546e0017c94")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 95.6515 90)
+			(at 238.76 90.5715 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SPI0_SCK"
+		(shape input)
+		(at 198.12 114.3 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "09ad91c4-00eb-42d1-b27b-214943115989")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 210.1161 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1678,7 +2492,7 @@
 	)
 	(global_label "BUSY_EDP"
 		(shape input)
-		(at 186.69 91.44 0)
+		(at 186.69 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1688,7 +2502,7 @@
 		)
 		(uuid "13eb73a6-981f-4299-81ae-216585bd4b60")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.2304 91.44 0)
+			(at 199.2304 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1700,7 +2514,7 @@
 	)
 	(global_label "SCL_RTC"
 		(shape input)
-		(at 234.95 109.22 270)
+		(at 238.76 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1710,7 +2524,7 @@
 		)
 		(uuid "1a77f564-2f77-4d7c-afb2-5ce3209718d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 120.188 90)
+			(at 238.76 123.998 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1722,7 +2536,7 @@
 	)
 	(global_label "SDA_TPS_5V"
 		(shape input)
-		(at 248.92 106.68 90)
+		(at 248.92 102.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1732,7 +2546,7 @@
 		)
 		(uuid "1bf721ea-af13-490a-8e9d-270cb590214f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 248.92 92.4463 90)
+			(at 248.92 88.6363 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1744,7 +2558,7 @@
 	)
 	(global_label "SDA_TCA_1"
 		(shape input)
-		(at 241.3 144.78 90)
+		(at 242.57 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1754,7 +2568,7 @@
 		)
 		(uuid "2084143a-a85e-4c25-aece-8dcfbc25b06d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 131.7558 90)
+			(at 242.57 129.2158 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1766,7 +2580,7 @@
 	)
 	(global_label "SDA_TCA_2"
 		(shape input)
-		(at 234.95 144.78 90)
+		(at 236.22 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1776,7 +2590,7 @@
 		)
 		(uuid "21482617-893c-411d-bc28-3d0099742d2e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 131.7558 90)
+			(at 236.22 129.2158 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1788,7 +2602,7 @@
 	)
 	(global_label "CS_HBRIDGE"
 		(shape input)
-		(at 186.69 88.9 0)
+		(at 186.69 121.92 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1798,7 +2612,7 @@
 		)
 		(uuid "3334fb99-f17b-41b5-8060-475f0e9e369e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.2866 88.9 0)
+			(at 201.2866 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1810,51 +2624,51 @@
 	)
 	(global_label "GATE_K1"
 		(shape input)
-		(at 186.69 93.98 0)
+		(at 135.89 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "37c33ab8-ab29-44ba-af66-906fccadb960")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.5975 93.98 0)
+			(at 124.9825 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "DC_EDP"
 		(shape input)
-		(at 186.69 142.24 0)
+		(at 135.89 76.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "3cbb059f-8739-4fa6-b614-778945efd463")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.8718 142.24 0)
+			(at 125.7082 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "SDA_PD_CONTROLLER"
 		(shape input)
-		(at 254 106.68 90)
+		(at 254 102.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1864,7 +2678,7 @@
 		)
 		(uuid "3ef6561f-80a9-486e-8866-9436df5094d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254 83.6772 90)
+			(at 254 79.8672 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1876,7 +2690,7 @@
 	)
 	(global_label "SDA_PWRMON"
 		(shape input)
-		(at 218.44 106.68 90)
+		(at 228.6 102.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1886,7 +2700,7 @@
 		)
 		(uuid "4262c9c6-601c-4f58-9b73-f99fe3fbd8ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 91.0553 90)
+			(at 228.6 87.2453 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1898,7 +2712,7 @@
 	)
 	(global_label "SCL_TPS_12V"
 		(shape input)
-		(at 243.84 109.22 270)
+		(at 243.84 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1908,7 +2722,7 @@
 		)
 		(uuid "46b4766f-8a90-43df-a2f1-d869a7b2ef6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 124.6027 90)
+			(at 243.84 128.4127 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1920,7 +2734,7 @@
 	)
 	(global_label "SCL_AHT_1"
 		(shape input)
-		(at 228.6 109.22 270)
+		(at 233.68 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1930,7 +2744,7 @@
 		)
 		(uuid "4a1858df-af2a-4ae9-9b18-dd848a4c2d70")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 122.2442 90)
+			(at 233.68 126.0542 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1942,7 +2756,29 @@
 	)
 	(global_label "CS_TC2"
 		(shape input)
-		(at 186.69 124.46 0)
+		(at 135.89 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d7dc96e-26f5-4b87-bd02-90d8b11f2033")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.0106 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SPI0_MOSI"
+		(shape input)
+		(at 198.12 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1950,9 +2786,75 @@
 			)
 			(justify left)
 		)
-		(uuid "4d7dc96e-26f5-4b87-bd02-90d8b11f2033")
+		(uuid "4fd6f0fc-135a-437e-a5ba-86fd390c76ba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.5694 124.46 0)
+			(at 210.9628 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SCL_INT_AGGREGATOR"
+		(shape input)
+		(at 259.08 113.03 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "583f84d6-7e04-4e51-ac62-4329eac2e47f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.08 136.3352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SPI0_MISO"
+		(shape input)
+		(at 186.69 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59560c7b-12f7-4a61-ab1a-53d7a64308f9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.5328 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SDA_INT_AGGREGATOR"
+		(shape input)
+		(at 259.08 102.87 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b5317f3-007f-4bbb-8d88-034d0a70b760")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.08 79.5043 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1964,7 +2866,7 @@
 	)
 	(global_label "SCL_TCA_1"
 		(shape input)
-		(at 241.3 147.32 270)
+		(at 242.57 149.86 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1974,7 +2876,7 @@
 		)
 		(uuid "5c88ba18-1e02-4900-976d-254589f7aa20")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 160.2837 90)
+			(at 242.57 162.8237 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1986,7 +2888,7 @@
 	)
 	(global_label "SDA_TOUCH"
 		(shape input)
-		(at 229.87 144.78 90)
+		(at 229.87 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1996,7 +2898,7 @@
 		)
 		(uuid "5f5d7986-d442-492c-820f-1142c7a2e2c0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 131.03 90)
+			(at 229.87 128.49 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2030,7 +2932,7 @@
 	)
 	(global_label "SCL_TCA_2"
 		(shape input)
-		(at 234.95 147.32 270)
+		(at 236.22 149.86 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2040,7 +2942,7 @@
 		)
 		(uuid "6302bcd8-0b16-4510-af38-a84b05c1e889")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.95 160.2837 90)
+			(at 236.22 162.8237 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2052,7 +2954,7 @@
 	)
 	(global_label "SCL_FANS"
 		(shape input)
-		(at 223.52 147.32 270)
+		(at 223.52 149.86 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2062,7 +2964,7 @@
 		)
 		(uuid "63831d1a-dc98-4d86-9473-af2a746ad66d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 159.4976 90)
+			(at 223.52 162.0376 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2072,31 +2974,9 @@
 			)
 		)
 	)
-	(global_label "MOSI"
-		(shape input)
-		(at 186.69 119.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "66fc2dd9-8694-41b4-a323-119603537769")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.2714 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "SCL_TOUCH"
 		(shape input)
-		(at 229.87 147.32 270)
+		(at 229.87 149.86 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2106,7 +2986,7 @@
 		)
 		(uuid "68b20939-b145-40d9-93e1-b7845c5e8e92")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 161.0095 90)
+			(at 229.87 163.5495 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2118,7 +2998,7 @@
 	)
 	(global_label "SDA_AHT_2"
 		(shape input)
-		(at 246.38 144.78 90)
+		(at 248.92 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2128,29 +3008,7 @@
 		)
 		(uuid "6e438cb1-9fda-4a2b-b6f1-d4b9adb6eb2f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.38 131.6953 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CLK"
-		(shape input)
-		(at 186.69 116.84 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "71b01cb3-add4-4f2f-9abb-b5c2ade68f24")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.2433 116.84 0)
+			(at 248.92 129.1553 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2162,7 +3020,7 @@
 	)
 	(global_label "CS_BME"
 		(shape input)
-		(at 186.69 86.36 0)
+		(at 186.69 119.38 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2172,7 +3030,7 @@
 		)
 		(uuid "761afd05-0afc-4f83-8009-12bffa01d111")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.9927 86.36 0)
+			(at 196.9927 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2184,29 +3042,51 @@
 	)
 	(global_label "GATE_K2"
 		(shape input)
-		(at 186.69 96.52 0)
+		(at 135.89 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "88dd3f94-2fa5-4b65-bcf2-242fa3eee56f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.5975 96.52 0)
+			(at 124.9825 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INT_AGGREGATOR"
+		(shape input)
+		(at 135.89 73.66 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a81ec4a3-f76d-4ecf-afcc-a5a718eb514e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.06 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "SCL_PD_CONTROLLER"
 		(shape input)
-		(at 254 109.22 270)
+		(at 254 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2216,7 +3096,7 @@
 		)
 		(uuid "b212723c-9d69-469b-a410-906635a984fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 254 132.1623 90)
+			(at 254 135.9723 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2250,7 +3130,7 @@
 	)
 	(global_label "SCL_TPS_5V"
 		(shape input)
-		(at 248.92 109.22 270)
+		(at 248.92 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2260,7 +3140,7 @@
 		)
 		(uuid "bb74fd04-1eb3-47ab-b0e6-6780ce27112f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 248.92 123.3932 90)
+			(at 248.92 127.2032 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2272,7 +3152,7 @@
 	)
 	(global_label "SCL_PWRMON"
 		(shape input)
-		(at 218.44 109.22 270)
+		(at 228.6 113.03 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2282,7 +3162,7 @@
 		)
 		(uuid "bcffc6c0-66a8-4a17-978b-673d5438a7f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 124.7842 90)
+			(at 228.6 128.5942 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2292,31 +3172,9 @@
 			)
 		)
 	)
-	(global_label "INT_UI"
-		(shape input)
-		(at 205.74 83.82 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bd0669f7-fa26-4f0b-b0ce-8a3c31558fb2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.531 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CS_EDP"
 		(shape input)
-		(at 186.69 114.3 0)
+		(at 186.69 124.46 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2326,7 +3184,7 @@
 		)
 		(uuid "bdedebe0-9df3-4139-a36b-587cec969cb8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.8113 114.3 0)
+			(at 196.8113 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2338,29 +3196,29 @@
 	)
 	(global_label "RST_EDP"
 		(shape input)
-		(at 186.69 111.76 0)
+		(at 135.89 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "c4844fc3-2805-42b4-98ff-c98396f0031f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 197.7789 111.76 0)
+			(at 124.8011 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "CS_TC1"
 		(shape input)
-		(at 186.69 121.92 0)
+		(at 186.69 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2370,7 +3228,7 @@
 		)
 		(uuid "c71728d9-5ffd-45ea-ba09-3d91c60ba049")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.5694 121.92 0)
+			(at 196.5694 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2382,7 +3240,7 @@
 	)
 	(global_label "SCL_AHT_2"
 		(shape input)
-		(at 246.38 147.32 270)
+		(at 248.92 149.86 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2392,7 +3250,7 @@
 		)
 		(uuid "d366b350-8d06-46f9-851a-e3cba4b2fb36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.38 160.3442 90)
+			(at 248.92 162.8842 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2404,7 +3262,7 @@
 	)
 	(global_label "SDA_FANS"
 		(shape input)
-		(at 223.52 144.78 90)
+		(at 223.52 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2414,7 +3272,7 @@
 		)
 		(uuid "e6af5efb-c2ad-4fd0-bd06-c1e7e0cd8a7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 132.5419 90)
+			(at 223.52 130.0019 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2426,7 +3284,7 @@
 	)
 	(global_label "SDA_TPS_12V"
 		(shape input)
-		(at 243.84 106.68 90)
+		(at 243.84 102.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2436,7 +3294,7 @@
 		)
 		(uuid "e86d9f4e-7260-46e0-b9b9-08c493b82004")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 91.2368 90)
+			(at 243.84 87.4268 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2470,7 +3328,7 @@
 	)
 	(global_label "SDA_AHT_1"
 		(shape input)
-		(at 228.6 106.68 90)
+		(at 233.68 102.87 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2480,13 +3338,325 @@
 		)
 		(uuid "f7dec450-85dc-4d62-ba8f-22646f6aaab4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 93.5953 90)
+			(at 233.68 89.7853 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 256.54 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "13d1a939-e511-4400-b84f-7aca547013cb")
+		(property "Reference" "R21"
+			(at 254.762 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 255.524 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 248.92 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 246.38 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 243.84 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b38607bb-6d83-4b81-bc3d-09165f116f0d")
+		)
+		(pin "2"
+			(uuid "bb3ae2a7-4da0-4f88-86f2-79437ee033ee")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 245.11 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1671b472-8d23-440e-a3a2-c8d2bade6452")
+		(property "Reference" "R93"
+			(at 243.332 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 244.094 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 237.49 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 234.95 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 245.11 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 232.41 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba4e2b5c-736e-48d0-9880-efd0b611f3f3")
+		)
+		(pin "2"
+			(uuid "786cd6e6-5190-4848-b1b6-830d89fbb6cf")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 191.77 111.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ad5336e-d456-4315-82bb-cb3d5ee3ab9e")
+		(property "Reference" "R113"
+			(at 190.5 113.538 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 193.04 112.776 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 191.77 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 191.77 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 191.77 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 191.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bc6d57a3-cf36-484c-98bc-878cd64854ed")
+		)
+		(pin "2"
+			(uuid "6a3d3413-b661-40a8-8e27-886079c7b466")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 219.71 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ae68050-2955-4af7-8891-07e151b0fa46")
+		(property "Reference" "R89"
+			(at 217.932 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 218.694 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 212.09 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 209.55 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 219.71 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 207.01 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4ae412d5-88de-4c00-93e9-2cc3cc4ac15e")
+		)
+		(pin "2"
+			(uuid "63cce690-83b4-4bdd-960a-4b95d8419aa1")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R89")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -2629,6 +3799,396 @@
 			(project ""
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 231.14 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5047af98-f024-4a23-aa3a-f063dec2e29b")
+		(property "Reference" "R78"
+			(at 229.362 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 230.124 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 223.52 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 220.98 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 231.14 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 218.44 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6cf38c07-afd2-4a73-967d-c2d99f5269d2")
+		)
+		(pin "2"
+			(uuid "ecc8d474-f3e7-4fd9-898d-35c2a12f032d")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 238.76 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "51922945-2c51-41ec-a016-87d4dd003947")
+		(property "Reference" "R92"
+			(at 236.982 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 237.744 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 231.14 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 228.6 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 226.06 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e4faad9e-df02-4a0b-9e0b-7714ba13e46a")
+		)
+		(pin "2"
+			(uuid "dd530a8e-62f7-4529-928c-ecd935787373")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 236.22 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "53057eda-edb5-4f47-9cbd-c8fc990876e5")
+		(property "Reference" "R79"
+			(at 234.442 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 235.204 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 228.6 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 226.06 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 223.52 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f66aceb4-313c-491d-85d1-386dd051350f")
+		)
+		(pin "2"
+			(uuid "4f3454e2-3c69-40c3-95ed-bbeafbc9f233")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 232.41 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5405b454-003f-4a1d-9b9c-9489d07067e9")
+		(property "Reference" "R91"
+			(at 230.632 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 231.394 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 224.79 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 222.25 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 219.71 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9bbbf94-9d73-4fa9-b484-7c092368b393")
+		)
+		(pin "2"
+			(uuid "d24eb021-6b75-46b3-ba54-0c2348649b26")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 238.76 152.4 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b693ad9-a7f5-4c60-a0b4-080e444c7a2c")
+		(property "Reference" "R97"
+			(at 236.982 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 237.744 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 231.14 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 228.6 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 226.06 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7998e618-53fe-4a17-8399-f3d06ddaf854")
+		)
+		(pin "2"
+			(uuid "20ffaf20-145c-430e-8007-553f599ee1f9")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -2780,17 +4340,34 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 201.93 73.66 0)
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 251.46 101.6 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "74575f43-07d1-4906-a4a0-a5cc2963ad1b")
-		(property "Reference" "#PWR048"
-			(at 201.93 77.47 0)
+		(uuid "71d2bd0d-5657-4816-8e3c-6ebc719e544b")
+		(property "Reference" "R82"
+			(at 249.682 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 250.444 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 243.84 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2798,16 +4375,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 201.93 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 201.93 73.66 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 241.3 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2815,8 +4384,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 201.93 73.66 0)
+		(property "Description" ""
+			(at 251.46 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2824,8 +4393,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 201.93 73.66 0)
+		(property "LCSC Part" "C23345"
+			(at 238.76 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2834,12 +4403,93 @@
 			)
 		)
 		(pin "1"
-			(uuid "07edde80-e30a-49f6-9a94-6adcfe6d248f")
+			(uuid "f542acd9-581c-4dab-89af-dd55b8da6fd2")
+		)
+		(pin "2"
+			(uuid "f07d4cba-72e7-4bb4-8005-20db46849747")
 		)
 		(instances
-			(project ""
+			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
-					(reference "#PWR048")
+					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 226.06 139.7 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "75413fc7-a90f-488f-a965-e7dbf1ad8fe2")
+		(property "Reference" "R90"
+			(at 224.282 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 225.044 140.97 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 218.44 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 215.9 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 213.36 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0bf61e02-6058-442e-939a-ea9bdbd7ec77")
+		)
+		(pin "2"
+			(uuid "d9839266-d374-4f9f-b55c-afd25f786087")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -3057,6 +4707,162 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 231.14 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "88ac6446-1d71-4c82-83a4-08e17020c796")
+		(property "Reference" "R84"
+			(at 229.362 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 230.124 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 223.52 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 220.98 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 231.14 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 218.44 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "38896400-0467-4041-8437-8dc77ef9dd6f")
+		)
+		(pin "2"
+			(uuid "b6b6a1fd-1223-4339-bf5f-030a56f1a407")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 236.22 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8cfd73c5-ff12-4644-9b20-4e7c79da23e6")
+		(property "Reference" "R85"
+			(at 234.442 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 235.204 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 226.06 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 223.52 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "642daf1a-1442-44a0-9102-472be4296a01")
+		)
+		(pin "2"
+			(uuid "144fb4dd-8ae3-4bdc-833a-85446c6cb5a6")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 160.02 60.96 0)
 		(unit 1)
@@ -3116,6 +4922,240 @@
 			(project ""
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 245.11 152.4 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f13811e-d9d2-4c43-91c0-33cd4a58552e")
+		(property "Reference" "R98"
+			(at 243.332 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 244.094 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 237.49 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 234.95 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 245.11 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 232.41 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96e3b081-b45a-4858-96b7-551bbf53e27c")
+		)
+		(pin "2"
+			(uuid "c23f79b6-73cb-4115-afaa-65faa7a3e153")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R98")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 256.54 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a41bfac0-d48c-4b8c-adb0-9460e889bab6")
+		(property "Reference" "R103"
+			(at 254.762 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 255.524 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 248.92 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 243.84 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "22e38893-82fe-48e7-ab44-b1eb8a9013de")
+		)
+		(pin "2"
+			(uuid "777d53d0-279f-4cd5-8436-103670185f7c")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 226.06 152.4 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b2e08ffb-8aab-4748-a4af-6ce30e6c696a")
+		(property "Reference" "R95"
+			(at 224.282 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 225.044 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 218.44 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 215.9 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 213.36 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0a5fbeee-07df-4281-b811-4444ce1b3b33")
+		)
+		(pin "2"
+			(uuid "24b9fc98-b455-445d-8814-75d0a374b127")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -3384,6 +5424,162 @@
 		)
 	)
 	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 241.3 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c128f6e3-d603-4e4d-bcac-4777495f943f")
+		(property "Reference" "R86"
+			(at 239.522 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 240.284 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 233.68 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 231.14 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "caf0222a-8d6b-4d7f-8a52-1858f8b5ac59")
+		)
+		(pin "2"
+			(uuid "c9fe3cd0-9284-455b-9b4d-db39811c6813")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 226.06 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c1b78623-d5ad-420b-bf65-d2a5f616b83a")
+		(property "Reference" "R83"
+			(at 224.282 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 225.044 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 218.44 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 215.9 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 213.36 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1b045b84-31b1-4592-9c6f-20473564a9f9")
+		)
+		(pin "2"
+			(uuid "c3a42834-7569-4175-9ceb-a1788229aa32")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 199.39 134.62 0)
 		(unit 1)
@@ -3529,35 +5725,34 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:0603WAF5103T5E")
-		(at 201.93 78.74 90)
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 219.71 152.4 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d27f9d19-3a58-4006-b7ea-69ef7de2531c")
-		(property "Reference" "R21"
-			(at 204.47 77.4699 90)
+		(uuid "c5cc5a3e-e218-4f45-850f-ad267ba81087")
+		(property "Reference" "R94"
+			(at 217.932 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "10K"
-			(at 204.47 80.0099 90)
+		(property "Value" "22"
+			(at 218.694 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "easyeda2kicad:R0603"
-			(at 209.55 78.74 0)
+			(at 212.09 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3565,8 +5760,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_510KR-5103-1_C23192.html"
-			(at 212.09 78.74 0)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 209.55 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3575,7 +5770,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 201.93 78.74 0)
+			(at 219.71 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3583,26 +5778,614 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC Part" "C23192"
-			(at 214.63 78.74 0)
+		(property "LCSC Part" "C23345"
+			(at 207.01 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "d7584df9-ced9-4f02-b140-11f48bafd0aa")
 		)
 		(pin "1"
-			(uuid "303226c5-f775-4e20-b371-3c32e78bda7b")
+			(uuid "85bd97a0-a918-436d-bca7-60d9c6dca341")
+		)
+		(pin "2"
+			(uuid "c71c84d8-c035-4585-bf49-03f3825ec904")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 226.06 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4f5225c-af8f-48c9-a037-dbd4711b54d9")
+		(property "Reference" "R20"
+			(at 224.282 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 225.044 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 218.44 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 215.9 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 213.36 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9322455e-1378-437c-b8e1-62d9d9bf2e1b")
+		)
+		(pin "2"
+			(uuid "8707923a-ed0c-4499-8804-4000b7fbe615")
 		)
 		(instances
 			(project ""
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
-					(reference "R21")
+					(reference "R20")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 191.77 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e4f1741b-0360-451b-adf4-16f8ef979b5e")
+		(property "Reference" "R112"
+			(at 190.5 116.078 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 193.04 115.316 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 191.77 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 191.77 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 191.77 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 191.77 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b7cf2ca-8ae3-438d-a6e1-eca840234b3b")
+		)
+		(pin "2"
+			(uuid "ad272630-8621-4dba-89a8-022a4e09fddb")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 246.38 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea26f535-ce5a-4d24-a535-3abc6a0820f4")
+		(property "Reference" "R87"
+			(at 244.602 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 245.364 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 238.76 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 236.22 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 233.68 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3348737e-a37c-478a-a324-5c2e0557020a")
+		)
+		(pin "2"
+			(uuid "fae99f3f-26a6-487b-b624-df3ffe220313")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 251.46 114.3 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea63eaa2-946b-41e1-9c12-785732851b68")
+		(property "Reference" "R88"
+			(at 249.682 113.03 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 250.444 115.57 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 243.84 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 241.3 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 238.76 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9ccf44b8-9b94-4e83-8ba3-806f7bc6ea9d")
+		)
+		(pin "2"
+			(uuid "c789f2f7-7230-4a95-9f23-415723d21142")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 232.41 152.4 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ee0e5468-4053-4d6a-b5e3-e4177441d98c")
+		(property "Reference" "R96"
+			(at 230.632 151.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 231.394 153.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 224.79 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 222.25 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 219.71 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6daac5a7-53b2-4079-aafb-b9839d3f5846")
+		)
+		(pin "2"
+			(uuid "6dde6eaf-1e6b-461e-8d84-348f99dcc6c5")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 241.3 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6ed6aeb-54a1-48be-9681-8632ab5062b0")
+		(property "Reference" "R80"
+			(at 239.522 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 240.284 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 233.68 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 231.14 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 228.6 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5195b8d7-089e-4714-bfab-f5f268136037")
+		)
+		(pin "2"
+			(uuid "c30e2d51-64b9-424b-a5b8-4bde48d0aa68")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0603WAF220JT5E")
+		(at 246.38 101.6 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f8317982-f51d-4ce5-9ea3-60ed40e9902c")
+		(property "Reference" "R81"
+			(at 244.602 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22"
+			(at 245.364 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0603"
+			(at 238.76 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_22R-22R0-1_C23345.html"
+			(at 236.22 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C23345"
+			(at 233.68 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "59aa021a-a01f-45c2-aca0-692639655bbe")
+		)
+		(pin "2"
+			(uuid "254e19b5-b692-4eea-86d6-6f87b20bd9d3")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(reference "R81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 41.656 46.736)
+		(size 25.4 7.874)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0405a781-8e46-4e68-9173-b5619058a4cd")
+		(property "Sheetname" "Fault Aggregator"
+			(at 41.656 46.0244 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Fault_Aggregator.kicad_sch"
+			(at 41.656 55.1946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633"
+					(page "9")
 				)
 			)
 		)
