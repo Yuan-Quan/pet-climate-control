@@ -5,6 +5,192 @@
 	(uuid "b15dac03-18b2-425f-a271-798ad7285195")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "easyeda2kicad:0603WAF5103T5E"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -169,6 +355,113 @@
 				)
 			)
 			(symbol "0603WAF7502T5E_0_1"
+				(rectangle
+					(start -2.54 1.02)
+					(end 2.54 -1.02)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "easyeda2kicad:0805W8F1002T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0805W8F1002T5E"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "easyeda2kicad:R0805"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C17414"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0805W8F1002T5E_0_1"
 				(rectangle
 					(start -2.54 1.02)
 					(end 2.54 -1.02)
@@ -1966,16 +2259,16 @@
 		(uuid "4fbe2372-984f-4c54-b066-d9cb02f88fd0")
 	)
 	(junction
-		(at 21.59 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "675dde37-86cf-4816-af58-2d0a215aa2cb")
-	)
-	(junction
 		(at 257.81 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bdf165b-ae3c-4c9b-9066-c98788c5e61a")
+	)
+	(junction
+		(at 114.3 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7081e6db-0a0d-4149-a7b0-af8a4c82736d")
 	)
 	(junction
 		(at 44.45 87.63)
@@ -1994,6 +2287,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b9f41c2-22d9-474f-8520-6dff13ab2c83")
+	)
+	(junction
+		(at 190.5 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7eeb44d4-08d6-466e-a46e-1f4e00db64b0")
 	)
 	(junction
 		(at 73.66 87.63)
@@ -2018,6 +2317,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "915d57f0-aa3c-422e-8fd5-16c23aea2d79")
+	)
+	(junction
+		(at 218.44 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94adeea0-569c-4a92-a142-efe44fc2eb3d")
 	)
 	(junction
 		(at 124.46 97.79)
@@ -2062,16 +2367,22 @@
 		(uuid "c6e8fee5-2719-4809-8185-ff47acdd5216")
 	)
 	(junction
+		(at 57.15 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c913d286-95d0-4808-a85e-db78149d800a")
+	)
+	(junction
 		(at 168.91 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d328696b-7683-48cf-a352-e7e6fa4bdeed")
 	)
 	(junction
-		(at 44.45 77.47)
+		(at 154.94 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d999b7b1-351a-4436-b4d4-76ec04865e0b")
+		(uuid "da8f8196-bdd4-4311-ae9d-5358a43ce5a5")
 	)
 	(junction
 		(at 83.82 102.87)
@@ -2108,12 +2419,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8311832-370e-49a0-8144-27b4e2aa0702")
-	)
-	(junction
-		(at 63.5 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e86f282e-aa77-4334-817e-f5a1bdb9e2dd")
 	)
 	(junction
 		(at 257.81 81.28)
@@ -2235,16 +2540,6 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 77.47) (xy 63.5 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e710629-d243-4bbf-9a7c-5b06ab41b042")
-	)
-	(wire
-		(pts
 			(xy 113.03 97.79) (xy 107.95 97.79)
 		)
 		(stroke
@@ -2262,16 +2557,6 @@
 			(type default)
 		)
 		(uuid "23334eb1-7dff-4985-807f-5cb28e315bb2")
-	)
-	(wire
-		(pts
-			(xy 21.59 72.39) (xy 21.59 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23e49a57-01e4-4550-9a91-17818d6d3679")
 	)
 	(wire
 		(pts
@@ -2312,26 +2597,6 @@
 			(type default)
 		)
 		(uuid "2b998ee1-8534-4dd5-a363-7627f3d20bab")
-	)
-	(wire
-		(pts
-			(xy 21.59 77.47) (xy 44.45 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cd2012f-deb5-413d-9d4e-14f9bb4b9115")
-	)
-	(wire
-		(pts
-			(xy 63.5 77.47) (xy 83.82 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dd4792f-48cc-4312-9b1b-cc4ba8d8a91b")
 	)
 	(wire
 		(pts
@@ -2635,6 +2900,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 49.53) (xy 96.52 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e411584-c8ad-4bd6-9f30-c5368558521b")
+	)
+	(wire
+		(pts
 			(xy 152.4 149.86) (xy 154.94 149.86)
 		)
 		(stroke
@@ -2755,6 +3030,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 144.78) (xy 193.04 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac55650-9024-4038-b6b2-43259841bbb2")
+	)
+	(wire
+		(pts
 			(xy 246.38 96.52) (xy 242.57 96.52)
 		)
 		(stroke
@@ -2855,6 +3140,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 29.21) (xy 195.58 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bedac39c-f82a-4d90-8d12-4f401bb4dfdc")
+	)
+	(wire
+		(pts
 			(xy 167.64 97.79) (xy 168.91 97.79)
 		)
 		(stroke
@@ -2872,6 +3167,16 @@
 			(type default)
 		)
 		(uuid "c0255568-50e1-438a-b3d6-7cf3a58ecd5e")
+	)
+	(wire
+		(pts
+			(xy 118.11 49.53) (xy 114.3 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1798a7d-2931-4d8c-a63d-76dc9883d647")
 	)
 	(wire
 		(pts
@@ -3002,6 +3307,16 @@
 			(type default)
 		)
 		(uuid "d51ae678-898b-4424-a0fa-2baefa286eef")
+	)
+	(wire
+		(pts
+			(xy 185.42 29.21) (xy 190.5 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d613da52-2b90-4925-ba3d-75cc98a88722")
 	)
 	(wire
 		(pts
@@ -3313,9 +3628,9 @@
 			)
 		)
 	)
-	(global_label "INT_UI"
+	(global_label "INT_ENCODERS"
 		(shape input)
-		(at 193.04 144.78 0)
+		(at 210.82 144.78 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3325,7 +3640,7 @@
 		)
 		(uuid "b658e734-9aeb-466b-a951-39d98842ad06")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.831 144.78 0)
+			(at 227.6542 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3335,9 +3650,9 @@
 			)
 		)
 	)
-	(global_label "INT_UI"
+	(global_label "INT_BUTTONS"
 		(shape input)
-		(at 96.52 49.53 0)
+		(at 118.11 49.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3347,7 +3662,7 @@
 		)
 		(uuid "d0e96376-c02d-40a0-9cf7-567fefd502c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.311 49.53 0)
+			(at 133.3719 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3357,9 +3672,9 @@
 			)
 		)
 	)
-	(global_label "INT_UI"
+	(global_label "INT_TOUCH"
 		(shape input)
-		(at 195.58 29.21 180)
+		(at 185.42 29.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3369,7 +3684,7 @@
 		)
 		(uuid "de39e702-86a2-490c-a8aa-7ca33a2e1336")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.789 29.21 0)
+			(at 172.3352 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3480,7 +3795,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 21.59 72.39 0)
+		(at 21.59 77.47 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3488,7 +3803,7 @@
 		(dnp no)
 		(uuid "04dbc5ad-88fb-41a0-92ae-201f1b08835e")
 		(property "Reference" "#PWR059"
-			(at 21.59 76.2 0)
+			(at 21.59 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3497,7 +3812,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 21.59 68.072 90)
+			(at 21.59 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3506,7 +3821,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 72.39 0)
+			(at 21.59 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3515,7 +3830,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 72.39 0)
+			(at 21.59 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3524,7 +3839,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 21.59 72.39 0)
+			(at 21.59 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3876,6 +4191,72 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
+		(at 262.89 106.68 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0906a63c-e339-4879-954c-1473490b3e08")
+		(property "Reference" "#PWR086"
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 262.89 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 262.89 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4690eeb-2453-4c8e-b0c0-fef5090ac0bf")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
 		(at 45.72 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4191,72 +4572,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 257.81 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1548e082-431b-4f63-afe6-263318cf7b0f")
-		(property "Reference" "#PWR083"
-			(at 257.81 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 257.81 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 257.81 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 257.81 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0f65a2ba-7440-4ad3-87ba-3ebca4f7e4ba")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 144.78 142.24 90)
 		(unit 1)
@@ -4470,72 +4785,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "18982b3c-0f15-4957-b890-7c7af2f6b951")
-		(property "Reference" "#PWR072"
-			(at 173.99 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 173.99 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9aa4292d-62f5-482f-92cd-b3341681d330")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 156.21 44.45 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4596,72 +4845,6 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 129.54 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1adb4bc4-fb41-4f63-9c25-7759308327a5")
-		(property "Reference" "#PWR063"
-			(at 129.54 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 129.54 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "59c82b28-50e4-4064-b59b-95254dd29e61")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -5029,72 +5212,6 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "R29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 168.91 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20b47931-b1cf-4a2d-862a-0818d0dcf345")
-		(property "Reference" "#PWR069"
-			(at 168.91 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.91 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 168.91 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e5985a5f-2a0e-495a-8433-45f1ce18d043")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -5665,6 +5782,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 154.94 138.43 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e6952b2-c5db-49b8-92f8-f3997bb90347")
+		(property "Reference" "JP2"
+			(at 157.48 137.1599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RESET TCA2"
+			(at 157.48 139.6999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 154.94 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 154.94 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aad9dff5-00b4-4c2c-b901-b03d02ca9d84")
+		)
+		(pin "2"
+			(uuid "f4b36ff3-95f3-4aad-9608-158ba582bde1")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 172.72 129.54 0)
 		(unit 1)
@@ -5801,6 +5988,72 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 124.46 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "33be4339-0647-430e-9386-a29a4a920aea")
+		(property "Reference" "#PWR062"
+			(at 124.46 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 124.46 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 124.46 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c01910be-583d-49e0-b96a-42c3447d93ba")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -5963,6 +6216,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 218.44 29.21 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3785041c-03e1-4524-b942-f4f0c32900bd")
+		(property "Reference" "#PWR0153"
+			(at 214.63 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 222.25 29.2099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 218.44 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a049d41-7812-462f-9fbc-6da08dfce4c4")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:0603WAF5103T5E")
 		(at 83.82 82.55 90)
 		(unit 1)
@@ -6036,6 +6356,72 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 168.91 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d9741e1-783e-47be-bb27-5c3cbb17063f")
+		(property "Reference" "#PWR069"
+			(at 168.91 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 168.91 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2aaf98f4-b3f1-49ab-bd25-9e555d96a11f")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -6186,138 +6572,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 213.36 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c6d4ff9-f574-471b-b0b5-bc24318cfa8f")
-		(property "Reference" "#PWR076"
-			(at 213.36 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 213.36 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.36 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bea14ea1-3ac3-4b55-9206-b8846f2e8200")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 262.89 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ceff8f2-033a-4935-8deb-fa4fc0d96d91")
-		(property "Reference" "#PWR086"
-			(at 262.89 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 262.89 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 262.89 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 262.89 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5e765572-2b4b-49d5-a277-4198235c1a4f")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR086")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 218.44 81.28 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6455,6 +6709,72 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 63.5 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "51591343-4ced-4073-8b0c-7920dae3bc83")
+		(property "Reference" "#PWR06"
+			(at 63.5 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 63.5 75.184 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 63.5 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9dd8b58c-f9ea-496d-ad72-a3cc5b2e810e")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7360,6 +7680,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 154.94 134.62 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66ef1d6e-c68a-40ee-8f88-66f463ea9a16")
+		(property "Reference" "#PWR041"
+			(at 154.94 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 154.94 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 154.94 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "88b48d5d-4db3-4456-9db5-1673a8d9e9ee")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
 		(at 229.87 101.6 90)
 		(unit 1)
@@ -7578,6 +7964,151 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0805W8F1002T5E")
+		(at 210.82 139.7 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ce1e6d0-1fa9-443e-a7b6-9359c95131b2")
+		(property "Reference" "R104"
+			(at 213.36 138.4299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 213.36 140.9699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0805"
+			(at 218.44 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
+			(at 220.98 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C17414"
+			(at 223.52 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cbde157b-d6ee-4cab-abbe-54ef4d4ef047")
+		)
+		(pin "1"
+			(uuid "97c8d961-8a58-43bb-bcd9-3d4d31c72a74")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 218.44 106.68 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70c52dd0-d9ab-48bc-8970-df586d9c4210")
+		(property "Reference" "#PWR079"
+			(at 218.44 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 218.44 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 218.44 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "07bcded1-0d4d-48af-bbf4-1e7c9719381d")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -7819,6 +8350,138 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 173.99 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7522e735-e39e-452d-8a88-3438cf5f8a6f")
+		(property "Reference" "#PWR072"
+			(at 173.99 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 173.99 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 173.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "edc9990b-edd0-4306-9b82-fe8a1331df35")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 190.5 19.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76df54ba-343e-45d8-bac1-0e8462a04373")
+		(property "Reference" "#PWR034"
+			(at 190.5 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 190.5 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 190.5 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "71fc12cb-41d8-4365-8ebf-7192c1c54112")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:0603WAF5103T5E")
 		(at 251.46 96.52 180)
 		(unit 1)
@@ -7891,6 +8554,85 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0805W8F1002T5E")
+		(at 114.3 44.45 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7af44af9-65af-4313-ab76-84d22c22e10f")
+		(property "Reference" "R101"
+			(at 116.84 43.1799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 116.84 45.7199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0805"
+			(at 121.92 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
+			(at 124.46 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C17414"
+			(at 127 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e86eb466-6e31-487c-a0be-dc5913d90c33")
+		)
+		(pin "1"
+			(uuid "d56644e2-f332-4fb4-98db-bd38b225598e")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -8238,138 +8980,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 218.44 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86b8c844-6507-411b-9f5a-5c69b2b49790")
-		(property "Reference" "#PWR079"
-			(at 218.44 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 218.44 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "51ce6f29-0e8f-4de7-ad93-1241d1f73d66")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 124.46 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8e1be954-44cd-4380-a679-b7674d4ed7cd")
-		(property "Reference" "#PWR062"
-			(at 124.46 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 124.46 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1606659b-4c15-4b82-b655-b6ca35f94928")
-		)
-		(instances
-			(project "pet_climate_control"
-				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
-					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "easyeda2kicad:EC11E15244G1")
 		(at 171.45 90.17 0)
 		(unit 1)
@@ -8456,6 +9066,72 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 44.45 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f7e3e27-d73e-40b5-9b44-65cc972d14e6")
+		(property "Reference" "#PWR05"
+			(at 44.45 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 44.45 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 44.45 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53549828-823c-46ba-98af-321b57d21080")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8673,6 +9349,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 210.82 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9323bb10-39f5-4505-802f-9adf39c438db")
+		(property "Reference" "#PWR036"
+			(at 210.82 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 210.82 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210.82 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210.82 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 210.82 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ec71340-9b9e-4475-a117-4d7989f766ea")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:0603WAF5103T5E")
 		(at 269.24 96.52 180)
 		(unit 1)
@@ -8751,6 +9493,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 257.81 106.68 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a127a4bc-46dc-4a73-abff-567f82c32831")
+		(property "Reference" "#PWR083"
+			(at 257.81 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 257.81 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 257.81 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 257.81 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6473c168-533b-4e2a-9397-3a2457f0613c")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:CL05B104KO5NNNC")
 		(at 262.89 76.2 90)
 		(unit 1)
@@ -8822,6 +9630,138 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "C46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 114.3 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a349e56f-d3ec-4556-88f0-36ca05809b0c")
+		(property "Reference" "#PWR028"
+			(at 114.3 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 114.3 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 114.3 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6abdb354-2a9b-43c2-ba8f-6a0ef40e09bf")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 83.82 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6f28624-4d85-4c76-9b37-bb4a91789480")
+		(property "Reference" "#PWR07"
+			(at 83.82 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 84.074 74.676 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 83.82 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aa6dd56a-0b76-4fdc-a983-ba1a03d09ce8")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -9200,7 +10140,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ae67b6d6-069a-4b40-8a5e-268893bb107d")
 		(property "Reference" "SW1"
 			(at 22.86 93.9799 90)
@@ -9933,7 +10872,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "be2f9456-ed10-49ee-94ba-cdf2ca5cd38b")
 		(property "Reference" "SW3"
 			(at 64.77 93.9799 90)
@@ -10065,6 +11003,142 @@
 			(project ""
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 57.15 39.37 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5fb2a03-365a-46d0-8e3c-3719559d36aa")
+		(property "Reference" "#PWR040"
+			(at 57.15 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 57.15 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "812eca7e-2d31-4327-9e76-b3c58eacb3ab")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 57.15 43.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c920f3e8-673a-4280-abb8-43c550cc20e3")
+		(property "Reference" "JP1"
+			(at 59.69 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RESET TCA1"
+			(at 59.69 44.4499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 57.15 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 57.15 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 57.15 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ddc15b0-490c-4a55-897f-df613c9b5f26")
+		)
+		(pin "2"
+			(uuid "11d23ba2-0301-4e98-a5d2-b59e1e214bf3")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -10845,7 +11919,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e6c5a3b4-9440-45ed-8296-31c6a4731f30")
 		(property "Reference" "SW4"
 			(at 85.4217 93.9799 90)
@@ -11067,6 +12140,138 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 213.36 106.68 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0735360-57cf-46d4-9240-50c0cc0dfa2f")
+		(property "Reference" "#PWR076"
+			(at 213.36 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 213.36 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 213.36 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c8c8114b-0c4c-4183-b083-23ea4093ae6e")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 129.54 107.95 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0bb1ff5-e52a-4017-9bf4-4379b3447b9c")
+		(property "Reference" "#PWR063"
+			(at 129.54 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 129.54 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 129.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1fe05a4c-4e50-4f53-adc9-cd10cb3b70aa")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -11476,6 +12681,85 @@
 			(project "pet_climate_control"
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:0805W8F1002T5E")
+		(at 190.5 24.13 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9e5a8ce-6a09-4c3c-adfe-0b10ecac3c03")
+		(property "Reference" "R102"
+			(at 193.04 22.8599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 193.04 25.3999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:R0805"
+			(at 198.12 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount-UniOhm_10KR-1002-1_C17414.html"
+			(at 200.66 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C17414"
+			(at 203.2 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "080ffd99-92cb-4c1d-81a8-526e662d9b7a")
+		)
+		(pin "1"
+			(uuid "74f38ab4-0206-462d-b211-9c6aea37463f")
+		)
+		(instances
+			(project "pet_climate_control"
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/a4ff3648-b58e-4762-829f-d525c986d5fd"
+					(reference "R102")
 					(unit 1)
 				)
 			)

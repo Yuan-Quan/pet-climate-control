@@ -1,4 +1,4 @@
-26882627973122134
+26900260570941005
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -73437,6 +73437,20 @@ SD2405AL
 12
 12
 MyUtils
+TestPoint_Pad_1.0x1.0mm_withMarking
+SMD rectangular pad as test Point, square 1.0mm side length
+test point SMD pad rectangle square
+0
+1
+1
+MyUtils
+TestPoint_THTPad_D1.5mm_Drill0.7mm
+THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm
+test point THT pad
+0
+1
+1
+MyUtils
 testing_pad
 
 
@@ -106834,6 +106848,20 @@ CONN-TH_4P-P2.54_L10.8-W10.2
 4
 4
 easyeda2kicad
+CONN-TH_WJ15EDGRC-3.81-4P
+
+
+0
+4
+4
+easyeda2kicad
+CONN-TH_WJ15EDGRC-3.81-6P
+
+
+0
+6
+6
+easyeda2kicad
 CONN-TH_XT30PW-M
 
 
@@ -106861,6 +106889,13 @@ HDR-TH_4P-P2.54-V-M-1
 0
 4
 4
+easyeda2kicad
+HTSSOP-24_L7.8-W4.4-P0.65-LS6.4-TL-EP
+
+
+0
+25
+25
 easyeda2kicad
 IND-SMD_L5.4-W5.2_FXL0530
 
@@ -106946,6 +106981,20 @@ R2512
 2
 2
 easyeda2kicad
+RELAY-TH_G5Q-14-DCXX
+
+
+0
+5
+5
+easyeda2kicad
+SMA_L4.2-W2.6-LS5.0-RD_1
+
+
+0
+2
+2
+easyeda2kicad
 SMB_L4.6-W3.6-LS5.3-BI
 
 
@@ -106974,6 +107023,13 @@ SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL
 8
 8
 easyeda2kicad
+SOP-8_L4.9-W3.9-P1.27-LS6.0-BL
+
+
+0
+8
+8
+easyeda2kicad
 SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
 
 
@@ -106995,6 +107051,13 @@ SW-TH_EC11E15244G1
 7
 7
 easyeda2kicad
+TSOT-23-8_L2.9-W1.6-P0.65-LS2.8-BL
+
+
+0
+8
+8
+easyeda2kicad
 TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL
 
 
@@ -107008,6 +107071,13 @@ USB-C_SMD-TYPE-C-31-M-12_1
 0
 18
 16
+easyeda2kicad
+USON-10_L2.5-W1.0-P0.50-BL
+
+
+0
+10
+10
 easyeda2kicad
 VQFN-HR-26_L4.0-W3.5_TPS55288RPMR
 

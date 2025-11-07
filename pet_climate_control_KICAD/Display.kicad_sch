@@ -5,6 +5,203 @@
 	(uuid "1d72b641-4b99-4ec7-8fa3-76783457f9d9")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Jumper:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "easyeda2kicad:PH-8P卧贴"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -496,9 +693,25 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 135.89 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66f4c9b1-fe70-4a20-b67d-6e32624c55cb")
+	)
+	(wire
+		(pts
+			(xy 135.89 97.79) (xy 135.89 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbb5716-58c6-4467-82c3-36f8e557a6c3")
+	)
 	(global_label "RST_EDP"
 		(shape input)
-		(at 135.89 105.41 90)
+		(at 135.89 97.79 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -508,7 +721,29 @@
 		)
 		(uuid "009b17da-4c95-4d9b-8cca-3f6dae1346f7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.89 94.3211 90)
+			(at 135.89 86.7011 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SPI0_SCK"
+		(shape input)
+		(at 128.27 105.41 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d1251f8-ff1a-455b-820f-534b031c9073")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.27 93.4139 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -540,28 +775,6 @@
 			)
 		)
 	)
-	(global_label "CLK"
-		(shape input)
-		(at 128.27 105.41 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7f453c03-0be3-4192-b0b2-2895df1d7232")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.27 98.8567 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CS_EDP"
 		(shape input)
 		(at 130.81 105.41 90)
@@ -584,7 +797,7 @@
 			)
 		)
 	)
-	(global_label "MOSI"
+	(global_label "SPI0_MOSI"
 		(shape input)
 		(at 125.73 105.41 90)
 		(fields_autoplaced yes)
@@ -594,9 +807,9 @@
 			)
 			(justify left)
 		)
-		(uuid "b9e0534d-a22a-4fc6-91b3-31c89c054931")
+		(uuid "ce0bbd8a-2583-4cdc-a0af-9dd4ba48f6d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 125.73 97.8286 90)
+			(at 125.73 92.5672 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -987,6 +1200,76 @@
 			(project ""
 				(path "/1d153231-9669-4aaa-a864-c75948b5b633/bb7d39b2-c952-4bfe-86c6-b2616c505b8d"
 					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Bridged")
+		(at 135.89 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb650051-06f0-4444-a068-1df3deeaa5f1")
+		(property "Reference" "JP3"
+			(at 138.43 100.3299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "EDP RST"
+			(at 138.43 102.8699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e34057d-ef64-480a-91c0-e0307d164190")
+		)
+		(pin "2"
+			(uuid "e862b5d3-4bf8-4545-889b-711d8e58a7b5")
+		)
+		(instances
+			(project ""
+				(path "/1d153231-9669-4aaa-a864-c75948b5b633/bb7d39b2-c952-4bfe-86c6-b2616c505b8d"
+					(reference "JP3")
 					(unit 1)
 				)
 			)
